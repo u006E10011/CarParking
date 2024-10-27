@@ -1,0 +1,42 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ab6447831da2e224589fbc7f4bd1adf1, type: 3}
+  m_Name: SoundConfig
+  m_EditorClassIdentifier: 
+  Smoothing: 0.5
+  GameSnapshot: {fileID: -8865923866703759957, guid: 59d8b286cd84c5b40945d7ce44b952ac,
+    type: 2}
+  UISnapshot: {fileID: 24500006, guid: 59d8b286cd84c5b40945d7ce44b952ac, type: 2}
+  UIMixer: {fileID: 2470618910829006970, guid: 59d8b286cd84c5b40945d7ce44b952ac, type: 2}
+  GameMixer: {fileID: 2470618910829006970, guid: 59d8b286cd84c5b40945d7ce44b952ac,
+    type: 2}
+  CarMixer: {fileID: 3424341241055596436, guid: 59d8b286cd84c5b40945d7ce44b952ac,
+    type: 2}
+  LineDrawerMixer: {fileID: 798635018610916753, guid: 59d8b286cd84c5b40945d7ce44b952ac,
+    type: 2}
+  MenuMusic: {fileID: 8300000, guid: 26e9fe27c799d0e4f8b4b67cdc48a120, type: 3}
+  GameMusic: {fileID: 8300000, guid: 26e9fe27c799d0e4f8b4b67cdc48a120, type: 3}
+  ButtonClick: {fileID: 8300000, guid: ddd16025d5ef32249bf91ac485f99fd8, type: 3}
+  GameOver: {fileID: 0}
+  Win: {fileID: 0}
+  LineDraw: {fileID: 8300000, guid: 377cd85d9cddc1a41899678fe3cd37a5, type: 3}
+  Motor: {fileID: 0}
+  Stop: {fileID: 8300000, guid: 5c2ce6cffe02e994d97cb74896bc3958, type: 3}
+  ImmersionInWater: {fileID: 8300000, guid: 6dea7a003b81d3e499fadee2acd62e39, type: 3}
+  StartIdle: {fileID: 8300000, guid: ff40dd64b1b2faa4a90af2bde8447129, type: 3}
+  Idle: {fileID: 8300000, guid: 50a20d80faf4fd148b6803b40e3d345b, type: 3}
+  StartMove: {fileID: 8300000, guid: 26b1540c8dc01574c97929fc55af415a, type: 3}
+  Move: {fileID: 8300000, guid: 29f38a1a6bd721a468aaef85c65bad29, type: 3}
+  ConflictCar: {fileID: 8300000, guid: 48baf094909736c4595aac2edf6fef94, type: 3}
+  ConflictOther: {fileID: 8300000, guid: f034bb876bcb7f848bd2e3568075685f, type: 3}
+  LoudGlass: {fileID: 8300000, guid: cec238e5c46eeea41b9973860e1dfa56, type: 3}
+  QuietGlass: {fileID: 8300000, guid: fdeda53f42c31224ebf1d1262b9d7dbf, type: 3}

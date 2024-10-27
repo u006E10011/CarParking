@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 13e92510a60e744459bb6b39116c4553, type: 3}
+  m_Name: TooltipConfig
+  m_EditorClassIdentifier: 
+  <DelayClose>k__BackingField: 3
+  <Data>k__BackingField:
+  - <Index>k__BackingField: 0
+    <Tooltip>k__BackingField: {fileID: 11400000, guid: 0cc992591c228274cbd3fe3154832369,
+      type: 2}
+  - <Index>k__BackingField: 3
+    <Tooltip>k__BackingField: {fileID: 11400000, guid: 33c439fba8c6d71468b8f5b201b3f1be,
+      type: 2}
+  - <Index>k__BackingField: 5
+    <Tooltip>k__BackingField: {fileID: 11400000, guid: 2a292231c02ed3146ba23e1ef9287ddc,
+      type: 2}
+  - <Index>k__BackingField: 14
+    <Tooltip>k__BackingField: {fileID: 11400000, guid: 0725ff028c78bad4f86ec30e82f1a0c2,
+      type: 2}
+  - <Index>k__BackingField: 18
+    <Tooltip>k__BackingField: {fileID: 11400000, guid: 5cb7eb14c78b8df40a77a4d68ef1c232,
+      type: 2}
