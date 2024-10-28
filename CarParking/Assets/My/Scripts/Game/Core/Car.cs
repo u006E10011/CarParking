@@ -6,8 +6,8 @@ namespace Project
     [SelectionBase]
     public class Car : MonoBehaviour, IDamagbe, ILineIgnoreColliderOnDraw
     {
-        private const int OBSTACLE_LAYER = 7;
-        private const int WATER_LAYER = 8;
+        private const int OBSTACLE_LAYER = 6;
+        private const int WATER_LAYER = 7;
 
         [field: SerializeField] public ParticleSystem Smoke { get; private set; }
         [field: SerializeField, Space(10)] public Transform Bottom { get; private set; }

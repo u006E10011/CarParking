@@ -65,7 +65,7 @@ GameObject:
   - component: {fileID: 2117398647101365605}
   - component: {fileID: 8872959710680974482}
   - component: {fileID: 289122829832698878}
-  m_Layer: 7
+  m_Layer: 6
   m_Name: Cube (1)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -170,7 +170,7 @@ GameObject:
   - component: {fileID: 2090055497058792959}
   - component: {fileID: 8713320701855549816}
   - component: {fileID: 8596766360340148014}
-  m_Layer: 7
+  m_Layer: 6
   m_Name: Cube
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -272,7 +272,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 361933562992272681}
-  m_Layer: 7
+  m_Layer: 6
   m_Name: LimitVertival
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -305,7 +305,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 8950636313293251439}
-  m_Layer: 7
+  m_Layer: 6
   m_Name: Limit
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -341,7 +341,7 @@ GameObject:
   - component: {fileID: 3730176979545827562}
   - component: {fileID: 4802923791471623010}
   - component: {fileID: 6351271432227794977}
-  m_Layer: 7
+  m_Layer: 6
   m_Name: Cube
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -446,7 +446,7 @@ GameObject:
   - component: {fileID: 129480033639227131}
   - component: {fileID: 2871873551634507929}
   - component: {fileID: 7252280186983463310}
-  m_Layer: 6
+  m_Layer: 10
   m_Name: GameZone
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -586,7 +586,7 @@ GameObject:
   - component: {fileID: 4352956817692223910}
   - component: {fileID: 5180689286056173072}
   - component: {fileID: 8207610068559784860}
-  m_Layer: 7
+  m_Layer: 6
   m_Name: Cube (1)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -691,8 +691,8 @@ GameObject:
   - component: {fileID: 1729236345232391481}
   - component: {fileID: 5520511193367362231}
   - component: {fileID: 2266351542967642330}
-  m_Layer: 8
-  m_Name: Ground
+  m_Layer: 7
+  m_Name: Water
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -793,7 +793,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 2195685716700914445}
-  m_Layer: 7
+  m_Layer: 6
   m_Name: LimitHorizontal
   m_TagString: Untagged
   m_Icon: {fileID: 0}

@@ -94,7 +94,7 @@ GameObject:
   - component: {fileID: 3748790879852909382}
   - component: {fileID: 1592616750457817702}
   - component: {fileID: 5104196956428641132}
-  m_Layer: 6
+  m_Layer: 9
   m_Name: First
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -137,8 +137,8 @@ BoxCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Size: {x: 0.33460116, y: 1.0618312, z: 0.99999976}
-  m_Center: {x: 0.33269885, y: 0.030915618, z: 0}
+  m_Size: {x: 2.5542176, y: 1.3904992, z: 1.4307872}
+  m_Center: {x: 0.33269876, y: 0.19524962, z: 0}
 --- !u!114 &5104196956428641132
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -153,6 +153,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   _contrller: {fileID: 5058232348541503994}
   _isStartActive: 1
+  _collider: {fileID: 8120780023661402607}
 --- !u!1 &5429264646202041213
 GameObject:
   m_ObjectHideFlags: 0
@@ -197,7 +198,7 @@ GameObject:
   - component: {fileID: 3344469505761127010}
   - component: {fileID: 5304787385168378386}
   - component: {fileID: 3813838931190513928}
-  m_Layer: 6
+  m_Layer: 9
   m_Name: Second
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -240,8 +241,8 @@ BoxCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Size: {x: 0.31165698, y: 1.0910857, z: 0.99999976}
-  m_Center: {x: 0.3441714, y: 0.045542866, z: -1.14661495e-14}
+  m_Size: {x: 2.5542176, y: 1.3904992, z: 1.4307872}
+  m_Center: {x: 0.33269876, y: 0.19524962, z: 0}
 --- !u!114 &3813838931190513928
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -256,6 +257,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   _contrller: {fileID: 5058232348541503994}
   _isStartActive: 0
+  _collider: {fileID: 210300766386130177}
 --- !u!1 &7904193312630205501
 GameObject:
   m_ObjectHideFlags: 0
@@ -437,6 +439,16 @@ PrefabInstance:
       propertyPath: m_Name
       value: RoadBollard-1 (1)
       objectReference: {fileID: 0}
+    - target: {fileID: 158352753535455414, guid: 66498b191d3c64e4ea56d4ed50eabbbd,
+        type: 3}
+      propertyPath: m_Layer
+      value: 7
+      objectReference: {fileID: 0}
+    - target: {fileID: 466720071795633786, guid: 66498b191d3c64e4ea56d4ed50eabbbd,
+        type: 3}
+      propertyPath: m_Layer
+      value: 7
+      objectReference: {fileID: 0}
     - target: {fileID: 682651933695003148, guid: 66498b191d3c64e4ea56d4ed50eabbbd,
         type: 3}
       propertyPath: m_LocalScale.x
@@ -501,6 +513,16 @@ PrefabInstance:
         type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2367835598604393105, guid: 66498b191d3c64e4ea56d4ed50eabbbd,
+        type: 3}
+      propertyPath: m_Layer
+      value: 7
+      objectReference: {fileID: 0}
+    - target: {fileID: 3549433887975895389, guid: 66498b191d3c64e4ea56d4ed50eabbbd,
+        type: 3}
+      propertyPath: m_Layer
+      value: 7
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -526,6 +548,16 @@ PrefabInstance:
       propertyPath: m_Name
       value: RoadBollard-1
       objectReference: {fileID: 0}
+    - target: {fileID: 158352753535455414, guid: 66498b191d3c64e4ea56d4ed50eabbbd,
+        type: 3}
+      propertyPath: m_Layer
+      value: 6
+      objectReference: {fileID: 0}
+    - target: {fileID: 466720071795633786, guid: 66498b191d3c64e4ea56d4ed50eabbbd,
+        type: 3}
+      propertyPath: m_Layer
+      value: 6
+      objectReference: {fileID: 0}
     - target: {fileID: 682651933695003148, guid: 66498b191d3c64e4ea56d4ed50eabbbd,
         type: 3}
       propertyPath: m_LocalScale.x
@@ -591,10 +623,24 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 2367835598604393105, guid: 66498b191d3c64e4ea56d4ed50eabbbd,
+        type: 3}
+      propertyPath: m_Layer
+      value: 6
+      objectReference: {fileID: 0}
+    - target: {fileID: 3549433887975895389, guid: 66498b191d3c64e4ea56d4ed50eabbbd,
+        type: 3}
+      propertyPath: m_Layer
+      value: 6
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 158352753535455414, guid: 66498b191d3c64e4ea56d4ed50eabbbd,
+        type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 210300766386130177}
   m_SourcePrefab: {fileID: 100100000, guid: 66498b191d3c64e4ea56d4ed50eabbbd, type: 3}
 --- !u!4 &2433379094625126234 stripped
 Transform:
@@ -602,6 +648,33 @@ Transform:
     type: 3}
   m_PrefabInstance: {fileID: 2935323542706834774}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &3066610258195406304 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 158352753535455414, guid: 66498b191d3c64e4ea56d4ed50eabbbd,
+    type: 3}
+  m_PrefabInstance: {fileID: 2935323542706834774}
+  m_PrefabAsset: {fileID: 0}
+--- !u!65 &210300766386130177
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3066610258195406304}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 0.8396892, y: 1.0730214, z: 0.19253996}
+  m_Center: {x: -0.24253523, y: 0.5267968, z: -0.0000010625323}
 --- !u!1001 &4106074355321843651
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -615,6 +688,16 @@ PrefabInstance:
       propertyPath: m_Name
       value: RoadBollard-1
       objectReference: {fileID: 0}
+    - target: {fileID: 158352753535455414, guid: 66498b191d3c64e4ea56d4ed50eabbbd,
+        type: 3}
+      propertyPath: m_Layer
+      value: 6
+      objectReference: {fileID: 0}
+    - target: {fileID: 466720071795633786, guid: 66498b191d3c64e4ea56d4ed50eabbbd,
+        type: 3}
+      propertyPath: m_Layer
+      value: 6
+      objectReference: {fileID: 0}
     - target: {fileID: 682651933695003148, guid: 66498b191d3c64e4ea56d4ed50eabbbd,
         type: 3}
       propertyPath: m_LocalScale.x
@@ -680,10 +763,24 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 2367835598604393105, guid: 66498b191d3c64e4ea56d4ed50eabbbd,
+        type: 3}
+      propertyPath: m_Layer
+      value: 6
+      objectReference: {fileID: 0}
+    - target: {fileID: 3549433887975895389, guid: 66498b191d3c64e4ea56d4ed50eabbbd,
+        type: 3}
+      propertyPath: m_Layer
+      value: 6
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 158352753535455414, guid: 66498b191d3c64e4ea56d4ed50eabbbd,
+        type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 8120780023661402607}
   m_SourcePrefab: {fileID: 100100000, guid: 66498b191d3c64e4ea56d4ed50eabbbd, type: 3}
 --- !u!4 &3567678347898217935 stripped
 Transform:
@@ -691,6 +788,33 @@ Transform:
     type: 3}
   m_PrefabInstance: {fileID: 4106074355321843651}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &4235952257300119413 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 158352753535455414, guid: 66498b191d3c64e4ea56d4ed50eabbbd,
+    type: 3}
+  m_PrefabInstance: {fileID: 4106074355321843651}
+  m_PrefabAsset: {fileID: 0}
+--- !u!65 &8120780023661402607
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4235952257300119413}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 0.8396892, y: 1.0730214, z: 0.19253996}
+  m_Center: {x: -0.24253523, y: 0.5267968, z: -0.0000010625323}
 --- !u!1001 &5373172734773970182
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -703,6 +827,16 @@ PrefabInstance:
         type: 3}
       propertyPath: m_Name
       value: RoadBollard-1 (1)
+      objectReference: {fileID: 0}
+    - target: {fileID: 158352753535455414, guid: 66498b191d3c64e4ea56d4ed50eabbbd,
+        type: 3}
+      propertyPath: m_Layer
+      value: 7
+      objectReference: {fileID: 0}
+    - target: {fileID: 466720071795633786, guid: 66498b191d3c64e4ea56d4ed50eabbbd,
+        type: 3}
+      propertyPath: m_Layer
+      value: 7
       objectReference: {fileID: 0}
     - target: {fileID: 682651933695003148, guid: 66498b191d3c64e4ea56d4ed50eabbbd,
         type: 3}
@@ -768,6 +902,16 @@ PrefabInstance:
         type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2367835598604393105, guid: 66498b191d3c64e4ea56d4ed50eabbbd,
+        type: 3}
+      propertyPath: m_Layer
+      value: 7
+      objectReference: {fileID: 0}
+    - target: {fileID: 3549433887975895389, guid: 66498b191d3c64e4ea56d4ed50eabbbd,
+        type: 3}
+      propertyPath: m_Layer
+      value: 7
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []

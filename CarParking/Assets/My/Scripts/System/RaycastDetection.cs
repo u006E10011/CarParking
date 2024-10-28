@@ -12,7 +12,7 @@ namespace Project
 
     public class RaycastDetection
     {
-        public const int LAYER = 6;
+        public const int LAYER = 10;
 
 #pragma warning disable IDE0052
         private readonly Camera _camera;

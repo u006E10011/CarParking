@@ -7,12 +7,11 @@ namespace Project
         [SerializeField] private PushingObstacleController _contrller;
         [SerializeField] private bool _isStartActive;
 
-        private Collider _collider;
+        [SerializeField, Space(5)] private Collider _collider;
         private bool _isActiveCollider;
 
         private void Awake()
         {
-            _collider = GetComponent<Collider>();
             _collider.enabled = _isStartActive;
 
             _contrller.Init(_isStartActive, transform);

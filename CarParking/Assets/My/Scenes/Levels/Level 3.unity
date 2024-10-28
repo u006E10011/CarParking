@@ -244,6 +244,16 @@ PrefabInstance:
       propertyPath: m_AnchoredPosition.y
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 1190321791242719830, guid: 80ce1df09afc24a4a865845f62ce9451,
+        type: 3}
+      propertyPath: m_AnchorMax.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1190321791242719830, guid: 80ce1df09afc24a4a865845f62ce9451,
+        type: 3}
+      propertyPath: m_AnchorMin.y
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 1747664761172769618, guid: 80ce1df09afc24a4a865845f62ce9451,
         type: 3}
       propertyPath: m_LocalPosition.x
@@ -624,6 +634,11 @@ PrefabInstance:
       propertyPath: m_Name
       value: '[SYSTEM]'
       objectReference: {fileID: 0}
+    - target: {fileID: 3950964694533820301, guid: 3102df2b9db67bb4c8cd5abc8e7c430e,
+        type: 3}
+      propertyPath: _text.Array.size
+      value: 2
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -837,7 +852,7 @@ PrefabInstance:
         type: 3}
       propertyPath: m_Materials.Array.data[0]
       value: 
-      objectReference: {fileID: 2105308640}
+      objectReference: {fileID: 1951464065}
     - target: {fileID: 4921209763532358578, guid: 478564d1f3dab49438a0c59c4dd9aae9,
         type: 3}
       propertyPath: m_Positions.Array.data[0].x
@@ -1060,7 +1075,7 @@ PrefabInstance:
         type: 3}
       propertyPath: m_Materials.Array.data[0]
       value: 
-      objectReference: {fileID: 2034588902}
+      objectReference: {fileID: 1915327408}
     - target: {fileID: 4921209763532358578, guid: 478564d1f3dab49438a0c59c4dd9aae9,
         type: 3}
       propertyPath: m_Positions.Array.data[0].x
@@ -1229,7 +1244,7 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 6a1c5a9cbdbf35c46a61413bee8abde3, type: 3}
---- !u!21 &2034588902
+--- !u!21 &1915327408
 Material:
   serializedVersion: 8
   m_ObjectHideFlags: 0
@@ -1258,8 +1273,8 @@ Material:
     serializedVersion: 3
     m_TexEnvs:
     - _BaseMap:
-        m_Texture: {fileID: 2800000, guid: 9f457faf020216842a501800f19454c7, type: 3}
-        m_Scale: {x: 1, y: 1}
+        m_Texture: {fileID: 2800000, guid: 17ec6557a2b512840987d726665394b0, type: 3}
+        m_Scale: {x: 5, y: 5}
         m_Offset: {x: 0, y: 0}
     - _BumpMap:
         m_Texture: {fileID: 0}
@@ -1282,8 +1297,8 @@ Material:
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     - _MainTex:
-        m_Texture: {fileID: 2800000, guid: 9f457faf020216842a501800f19454c7, type: 3}
-        m_Scale: {x: 1, y: 1}
+        m_Texture: {fileID: 2800000, guid: 17ec6557a2b512840987d726665394b0, type: 3}
+        m_Scale: {x: 5, y: 5}
         m_Offset: {x: 0, y: 0}
     - _MetallicGlossMap:
         m_Texture: {fileID: 0}
@@ -1347,11 +1362,11 @@ Material:
     - _ZWrite: 0
     m_Colors:
     - _BaseColor: {r: 0, g: 0.47843137, b: 0.8666667, a: 1}
-    - _Color: {r: 1, g: 0, b: 0.9320464, a: 1}
+    - _Color: {r: 0, g: 0.47843128, b: 0.8666667, a: 1}
     - _EmissionColor: {r: 0.08735754, g: 0.08735754, b: 0.08735754, a: 1}
     - _SpecColor: {r: 0.19999996, g: 0.19999996, b: 0.19999996, a: 1}
   m_BuildTextureStacks: []
---- !u!21 &2105308640
+--- !u!21 &1951464065
 Material:
   serializedVersion: 8
   m_ObjectHideFlags: 0
@@ -1380,8 +1395,8 @@ Material:
     serializedVersion: 3
     m_TexEnvs:
     - _BaseMap:
-        m_Texture: {fileID: 2800000, guid: 9f457faf020216842a501800f19454c7, type: 3}
-        m_Scale: {x: 1, y: 1}
+        m_Texture: {fileID: 2800000, guid: 17ec6557a2b512840987d726665394b0, type: 3}
+        m_Scale: {x: 5, y: 5}
         m_Offset: {x: 0, y: 0}
     - _BumpMap:
         m_Texture: {fileID: 0}
@@ -1404,8 +1419,8 @@ Material:
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     - _MainTex:
-        m_Texture: {fileID: 2800000, guid: 9f457faf020216842a501800f19454c7, type: 3}
-        m_Scale: {x: 1, y: 1}
+        m_Texture: {fileID: 2800000, guid: 17ec6557a2b512840987d726665394b0, type: 3}
+        m_Scale: {x: 5, y: 5}
         m_Offset: {x: 0, y: 0}
     - _MetallicGlossMap:
         m_Texture: {fileID: 0}
@@ -1469,7 +1484,7 @@ Material:
     - _ZWrite: 0
     m_Colors:
     - _BaseColor: {r: 0.9137255, g: 0.972549, b: 0, a: 1}
-    - _Color: {r: 1, g: 0, b: 0.9320464, a: 1}
+    - _Color: {r: 0.9137255, g: 0.972549, b: 0, a: 1}
     - _EmissionColor: {r: 0.08735754, g: 0.08735754, b: 0.08735754, a: 1}
     - _SpecColor: {r: 0.19999996, g: 0.19999996, b: 0.19999996, a: 1}
   m_BuildTextureStacks: []

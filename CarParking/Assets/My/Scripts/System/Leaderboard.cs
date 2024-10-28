@@ -6,6 +6,7 @@ namespace Project
     public static class Leaderboard
     {
         private const string ALL_TIME_OF_PASSED = "AllTimeOfPassed";
+        private const string MAX_PASSED_LEVEL = "MaxPassedLevel";
 
         public static void SetAllTimeOfPasseg()
         {
@@ -25,6 +26,12 @@ namespace Project
             }
 
             //Debug.Log($"Count: {count}\nPassedLevel: {passedLevel}\nAllTimeOfPassege: {allTimeOfPassege}\n Result: {result}");
+        }
+
+        public static void MaxPassedLevel(int level)
+        {
+            if(level > YandexGame.savesData.PassedLevel.FindIndex(p => p == false))
+                YandexGame.NewLeaderboardScores(MAX_PASSED_LEVEL, level);
         }
 
     }

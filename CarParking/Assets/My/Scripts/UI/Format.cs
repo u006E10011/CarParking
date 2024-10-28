@@ -13,20 +13,48 @@ namespace Project
         /// <br>format = true: time = 120 => 2, time = 68 => 1:08</br>
         /// <br>format = false: time = 120 => 2:00, time = 68 => 1:08</br>
         /// </param>
+        /// <param name="milliseconds">
+        /// <br>По умолчанию равен false</br>
+        /// <br>Если равно true, то будут учитыватся только секунды и миллисекунды</br>
+        /// </param>
+        /// <param name="enableSuffix">
+        /// <br>format по умолчанию равен false</br>
+        /// <br>Если равно true, то будет в конце добавлятся суффиксное обозначение времени</br>
+        /// </param>
         /// <returns>Возвращает отформатированное время</returns>
-        public static string Time(float time, bool format = false)
+        public static string Time(float time, bool format = false, bool milliseconds = false, bool enableSuffix = false)
         {
             TimeSpan span = TimeSpan.FromSeconds(time);
             string formattedTime = default;
 
-            if (span.Hours == 0)
+            if ((span.Hours == 0 && !milliseconds) || span.Hours == 0 && milliseconds && span.Minutes > 0)
                 formattedTime = Minutes(span, format);
+            else if (span.Hours == 0 && milliseconds && span.Minutes < 1)
+                formattedTime = Mililseconds(span, format);
             else
                 formattedTime = Hour(span, format);
 
-            return formattedTime;
+            return enableSuffix ? formattedTime + TimeSuffixDesignation.GetSuffix(time) : formattedTime;
         }
 
+
+        private static string Mililseconds(TimeSpan time, bool format = false)
+        {
+            if (time.Seconds < 10)
+            {
+                if (time.Seconds == 0 && format)
+                    return time.ToString(@"ss").Replace("0", string.Empty);
+                else
+                    return time.ToString(@"s\.ff");
+            }
+            else
+            {
+                if (time.Milliseconds == 0 && format)
+                    return time.ToString(@"ss");
+                else
+                    return time.ToString(@"ss\.ff");
+            }
+        }
 
         private static string Minutes(TimeSpan time, bool format = false)
         {

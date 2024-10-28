@@ -1,16 +1,15 @@
 ﻿using UnityEngine;
 using UnityEngine.UI;
+using YG;
 
 namespace Project
 {
     public class SettingsMenu : MonoBehaviour
     {
-        private const string URL = "https://t.me/u8bitinc";
-
         [SerializeField] private Slider _soundSlider;
         [SerializeField] private Toggle _toggleSound;
 
-        [SerializeField, Space(10)] private Button _telegramButton;
+        [SerializeField, Space(10)] private Button _evaluateButton;
 
         [SerializeField, Space(10)] private Button _ru;
         [SerializeField] private Button _en;
@@ -23,21 +22,21 @@ namespace Project
             _soundSlider.onValueChanged.AddListener(VolumeChange);
             _toggleSound.onValueChanged.AddListener(ToggleSound);
 
-            _telegramButton.onClick.AddListener(Telegram);
+            _evaluateButton.onClick.AddListener(Evaluate);
 
             _ru.onClick.AddListener(RU);
             _en.onClick.AddListener(EN);
             _tr.onClick.AddListener(TR);
 
             GetData();
-    }
+        }
 
         private void OnDisable()
         {
             _soundSlider.onValueChanged.RemoveListener(VolumeChange);
             _toggleSound.onValueChanged.RemoveListener(ToggleSound);
 
-            _telegramButton.onClick.RemoveListener(Telegram);
+            _evaluateButton.onClick.RemoveListener(Evaluate);
 
             _ru.onClick.RemoveListener(RU);
             _en.onClick.RemoveListener(EN);
@@ -69,7 +68,7 @@ namespace Project
             _toggleSound.isOn = value;
         }
 
-        private void Telegram() => Application.OpenURL(URL);
+        private void Evaluate() => YandexGame.ReviewShow(true);
 
         private void RU() => Language.Select(LanguageType.RU);
         private void EN() => Language.Select(LanguageType.EN);

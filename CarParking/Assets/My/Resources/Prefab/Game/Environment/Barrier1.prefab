@@ -9,7 +9,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 3570013589309928974}
-  m_Layer: 7
+  m_Layer: 6
   m_Name: Barrier1
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -43,7 +43,7 @@ PrefabInstance:
     - target: {fileID: 5783182743194122736, guid: d4f40363aa44ea649ac792f348b8c36a,
         type: 3}
       propertyPath: m_Layer
-      value: 7
+      value: 6
       objectReference: {fileID: 0}
     - target: {fileID: 5783182743194122736, guid: d4f40363aa44ea649ac792f348b8c36a,
         type: 3}
@@ -53,7 +53,7 @@ PrefabInstance:
     - target: {fileID: 5947824462593700795, guid: d4f40363aa44ea649ac792f348b8c36a,
         type: 3}
       propertyPath: m_Layer
-      value: 7
+      value: 6
       objectReference: {fileID: 0}
     - target: {fileID: 5947824462593700795, guid: d4f40363aa44ea649ac792f348b8c36a,
         type: 3}
@@ -68,7 +68,7 @@ PrefabInstance:
     - target: {fileID: 6251666189375065463, guid: d4f40363aa44ea649ac792f348b8c36a,
         type: 3}
       propertyPath: m_Layer
-      value: 7
+      value: 6
       objectReference: {fileID: 0}
     - target: {fileID: 6251666189375065463, guid: d4f40363aa44ea649ac792f348b8c36a,
         type: 3}
@@ -143,7 +143,7 @@ PrefabInstance:
     - target: {fileID: 7328177842769079452, guid: d4f40363aa44ea649ac792f348b8c36a,
         type: 3}
       propertyPath: m_Layer
-      value: 7
+      value: 6
       objectReference: {fileID: 0}
     - target: {fileID: 7328177842769079452, guid: d4f40363aa44ea649ac792f348b8c36a,
         type: 3}
@@ -153,7 +153,7 @@ PrefabInstance:
     - target: {fileID: 8371286075628062544, guid: d4f40363aa44ea649ac792f348b8c36a,
         type: 3}
       propertyPath: m_Layer
-      value: 7
+      value: 6
       objectReference: {fileID: 0}
     - target: {fileID: 8371286075628062544, guid: d4f40363aa44ea649ac792f348b8c36a,
         type: 3}

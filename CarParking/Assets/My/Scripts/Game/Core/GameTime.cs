@@ -39,7 +39,7 @@ namespace Project
             {
                 _time += UnityEngine.Time.deltaTime;
 
-                _text.text = Format.Time(_time);
+                _text.text = Format.Time(_time, milliseconds: true);
             }
         }
 

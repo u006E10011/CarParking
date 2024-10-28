@@ -35,13 +35,9 @@ namespace Project
                 }
             }
 #endif
+            if (Input.GetKeyDown(KeyCode.P))
+                ResetProgress();
 
-            if (Input.GetKeyDown(KeyCode.I))
-                LoaderConfig.Log();
-
-            if (Input.GetKeyDown(KeyCode.U))
-                LoaderConfig.Init();
-        
             if (Input.GetKeyDown(KeyCode.Alpha0))
                 PassedAllLevels();
         }
@@ -57,11 +53,22 @@ namespace Project
             for (int i = 0; i < YandexGame.savesData.PassedLevel.Count; i++)
             {
                 YandexGame.savesData.PassedLevel[i] = true;
+                YandexGame.savesData.UnlockedLevel[i] = true;
                 YandexGame.savesData.TimeOfPassege[i] = 33 * 60 + 33;
             }
 
             YandexGame.SaveProgress();
             EventBus.Instance.OnUpdateLevelState?.Invoke();
+        }
+
+        private void UnlockedAllLevel()
+        {
+            for (int i = 0; i < YandexGame.savesData.PassedLevel.Count; i++)
+                YandexGame.savesData.UnlockedLevel[i] = true;
+
+            YandexGame.SaveProgress();
+            EventBus.Instance.OnUpdateLevelState?.Invoke();
+            EventBus.Instance.OnShowEnableEvaluationWindow?.Invoke();
         }
 
         private void OnGUI()
@@ -72,17 +79,11 @@ namespace Project
             if (GUI.Button(new Rect(new Vector2(_position.x + _offset.x, _position.y + _offset.y), _size), "ResetProgress"))
                 ResetProgress();
 
-            if (GUI.Button(new Rect(new Vector2(_position.x + (_offset.x * 2), _position.y + _offset.y), _size), "SaveProgress"))
-                YandexGame.SaveProgress();
-
-            if (GUI.Button(new Rect(new Vector2(_position.x + (_offset.x * 3), _position.y + _offset.y), _size), "LoadProgress"))
-                YandexGame.LoadProgress();
-
-            if (GUI.Button(new Rect(new Vector2(_position.x + (_offset.x * 4), _position.y + _offset.y), _size), "Init"))
-                LoaderConfig.Init();
-
-            if (GUI.Button(new Rect(new Vector2(_position.x + (_offset.x * 5), _position.y + _offset.y), _size), "PassedAllLevels"))
+            if (GUI.Button(new Rect(new Vector2(_position.x + (_offset.x * 2), _position.y + _offset.y), _size), "PassedAllLevels"))
                 PassedAllLevels();
+
+            if (GUI.Button(new Rect(new Vector2(_position.x + (_offset.x * 3), _position.y + _offset.y), _size), "UnlockedAllLevel"))
+                UnlockedAllLevel();
         }
     }
 }

@@ -66,7 +66,9 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   _config: {fileID: 11400000, guid: e319b17754e109f4cb843eea3dd7a371, type: 2}
+  _identical: 1
   _colorLineRenderer: 0
+  _colorParking: 0
   _material: {fileID: 2100000, guid: 0e6e960f4273786469b536384cc6e59e, type: 2}
   _car: {fileID: 3410698247461187162}
   _line: {fileID: 1119296550782884432}
@@ -80,7 +82,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 8375152827155509180}
-  m_Layer: 0
+  m_Layer: 10
   m_Name: Mesh
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -113,7 +115,7 @@ GameObject:
   m_Component:
   - component: {fileID: 2390254968718818129}
   - component: {fileID: 8791376959859628442}
-  m_Layer: 6
+  m_Layer: 10
   m_Name: Other
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -241,7 +243,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 5541953752502786065}
-  m_Layer: 6
+  m_Layer: 10
   m_Name: Sound
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -274,7 +276,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 6818234332581481645}
-  m_Layer: 0
+  m_Layer: 10
   m_Name: Bottom
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -308,7 +310,7 @@ GameObject:
   - component: {fileID: 4429526137803625611}
   - component: {fileID: 6350548356332124020}
   - component: {fileID: 2822225091760792870}
-  m_Layer: 6
+  m_Layer: 10
   m_Name: Parking
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -430,7 +432,7 @@ GameObject:
   m_Component:
   - component: {fileID: 5767987429600946269}
   - component: {fileID: 5201011502654901356}
-  m_Layer: 6
+  m_Layer: 10
   m_Name: Motor
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -713,7 +715,7 @@ GameObject:
   - component: {fileID: 7489142298645489320}
   - component: {fileID: 3410698247461187162}
   - component: {fileID: 8183999952143436645}
-  m_Layer: 6
+  m_Layer: 10
   m_Name: Car
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -940,6 +942,11 @@ PrefabInstance:
       propertyPath: m_Name
       value: car smoke FX
       objectReference: {fileID: 0}
+    - target: {fileID: 103469141508107623, guid: d9bfb8467da0a7645a5433ecff7ec633,
+        type: 3}
+      propertyPath: m_Layer
+      value: 10
+      objectReference: {fileID: 0}
     - target: {fileID: 103469141508107673, guid: d9bfb8467da0a7645a5433ecff7ec633,
         type: 3}
       propertyPath: m_Materials.Array.data[0]
@@ -974,6 +981,11 @@ PrefabInstance:
         type: 3}
       propertyPath: m_Name
       value: park reach FX
+      objectReference: {fileID: 0}
+    - target: {fileID: 1776876043443203900, guid: 828e05834f705044c985dc061ee838f6,
+        type: 3}
+      propertyPath: m_Layer
+      value: 10
       objectReference: {fileID: 0}
     - target: {fileID: 1776876043443203901, guid: 828e05834f705044c985dc061ee838f6,
         type: 3}
@@ -1095,6 +1107,16 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 8375152827155509180}
     m_Modifications:
+    - target: {fileID: 325769530158717731, guid: 5e33e356e4214f84c8a37b31d9697f0d,
+        type: 3}
+      propertyPath: m_Layer
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: 731422798687104664, guid: 5e33e356e4214f84c8a37b31d9697f0d,
+        type: 3}
+      propertyPath: m_Layer
+      value: 10
+      objectReference: {fileID: 0}
     - target: {fileID: 2048616764513898630, guid: 5e33e356e4214f84c8a37b31d9697f0d,
         type: 3}
       propertyPath: m_LocalPosition.x
@@ -1145,10 +1167,40 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 2438311800936465291, guid: 5e33e356e4214f84c8a37b31d9697f0d,
+        type: 3}
+      propertyPath: m_Layer
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: 2554625788759724808, guid: 5e33e356e4214f84c8a37b31d9697f0d,
+        type: 3}
+      propertyPath: m_Layer
+      value: 10
+      objectReference: {fileID: 0}
     - target: {fileID: 3225874551983908691, guid: 5e33e356e4214f84c8a37b31d9697f0d,
         type: 3}
       propertyPath: m_Name
       value: Samurai_Yellow_A
+      objectReference: {fileID: 0}
+    - target: {fileID: 3225874551983908691, guid: 5e33e356e4214f84c8a37b31d9697f0d,
+        type: 3}
+      propertyPath: m_Layer
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: 4883944843031219016, guid: 5e33e356e4214f84c8a37b31d9697f0d,
+        type: 3}
+      propertyPath: m_Layer
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: 6920363780595138528, guid: 5e33e356e4214f84c8a37b31d9697f0d,
+        type: 3}
+      propertyPath: m_Layer
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: 7588791278407695539, guid: 5e33e356e4214f84c8a37b31d9697f0d,
+        type: 3}
+      propertyPath: m_Layer
+      value: 10
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []

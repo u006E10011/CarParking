@@ -137,7 +137,7 @@ GameObject:
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
+  m_StaticEditorFlags: 2147483647
   m_IsActive: 1
 --- !u!4 &11747682
 Transform:
@@ -164,10 +164,25 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1369539556}
     m_Modifications:
+    - target: {fileID: 650696084408611457, guid: f52abc452564bb94a96d5edbf559724e,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
+    - target: {fileID: 1772621766682089805, guid: f52abc452564bb94a96d5edbf559724e,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     - target: {fileID: 2624747480165519636, guid: f52abc452564bb94a96d5edbf559724e,
         type: 3}
       propertyPath: m_Name
       value: TrafficCones (1)
+      objectReference: {fileID: 0}
+    - target: {fileID: 2624747480165519636, guid: f52abc452564bb94a96d5edbf559724e,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     - target: {fileID: 3776023611716791233, guid: f52abc452564bb94a96d5edbf559724e,
         type: 3}
@@ -219,6 +234,16 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4212896488739525482, guid: f52abc452564bb94a96d5edbf559724e,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
+    - target: {fileID: 8004567573799405279, guid: f52abc452564bb94a96d5edbf559724e,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -238,10 +263,25 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 551674012}
     m_Modifications:
+    - target: {fileID: 650696084408611457, guid: f52abc452564bb94a96d5edbf559724e,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
+    - target: {fileID: 1772621766682089805, guid: f52abc452564bb94a96d5edbf559724e,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     - target: {fileID: 2624747480165519636, guid: f52abc452564bb94a96d5edbf559724e,
         type: 3}
       propertyPath: m_Name
       value: TrafficCones (9)
+      objectReference: {fileID: 0}
+    - target: {fileID: 2624747480165519636, guid: f52abc452564bb94a96d5edbf559724e,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     - target: {fileID: 3776023611716791233, guid: f52abc452564bb94a96d5edbf559724e,
         type: 3}
@@ -293,6 +333,16 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4212896488739525482, guid: f52abc452564bb94a96d5edbf559724e,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
+    - target: {fileID: 8004567573799405279, guid: f52abc452564bb94a96d5edbf559724e,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -312,10 +362,25 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 551674012}
     m_Modifications:
+    - target: {fileID: 650696084408611457, guid: f52abc452564bb94a96d5edbf559724e,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
+    - target: {fileID: 1772621766682089805, guid: f52abc452564bb94a96d5edbf559724e,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     - target: {fileID: 2624747480165519636, guid: f52abc452564bb94a96d5edbf559724e,
         type: 3}
       propertyPath: m_Name
       value: TrafficCones (3)
+      objectReference: {fileID: 0}
+    - target: {fileID: 2624747480165519636, guid: f52abc452564bb94a96d5edbf559724e,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     - target: {fileID: 3776023611716791233, guid: f52abc452564bb94a96d5edbf559724e,
         type: 3}
@@ -367,6 +432,16 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4212896488739525482, guid: f52abc452564bb94a96d5edbf559724e,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
+    - target: {fileID: 8004567573799405279, guid: f52abc452564bb94a96d5edbf559724e,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -386,10 +461,25 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 551674012}
     m_Modifications:
+    - target: {fileID: 650696084408611457, guid: f52abc452564bb94a96d5edbf559724e,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
+    - target: {fileID: 1772621766682089805, guid: f52abc452564bb94a96d5edbf559724e,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     - target: {fileID: 2624747480165519636, guid: f52abc452564bb94a96d5edbf559724e,
         type: 3}
       propertyPath: m_Name
       value: TrafficCones (13)
+      objectReference: {fileID: 0}
+    - target: {fileID: 2624747480165519636, guid: f52abc452564bb94a96d5edbf559724e,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     - target: {fileID: 3776023611716791233, guid: f52abc452564bb94a96d5edbf559724e,
         type: 3}
@@ -441,6 +531,16 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4212896488739525482, guid: f52abc452564bb94a96d5edbf559724e,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
+    - target: {fileID: 8004567573799405279, guid: f52abc452564bb94a96d5edbf559724e,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -466,7 +566,7 @@ GameObject:
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
+  m_StaticEditorFlags: 2147483647
   m_IsActive: 1
 --- !u!4 &189370133
 Transform:
@@ -493,10 +593,25 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 551674012}
     m_Modifications:
+    - target: {fileID: 650696084408611457, guid: f52abc452564bb94a96d5edbf559724e,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
+    - target: {fileID: 1772621766682089805, guid: f52abc452564bb94a96d5edbf559724e,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     - target: {fileID: 2624747480165519636, guid: f52abc452564bb94a96d5edbf559724e,
         type: 3}
       propertyPath: m_Name
       value: TrafficCones (18)
+      objectReference: {fileID: 0}
+    - target: {fileID: 2624747480165519636, guid: f52abc452564bb94a96d5edbf559724e,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     - target: {fileID: 3776023611716791233, guid: f52abc452564bb94a96d5edbf559724e,
         type: 3}
@@ -548,6 +663,16 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4212896488739525482, guid: f52abc452564bb94a96d5edbf559724e,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
+    - target: {fileID: 8004567573799405279, guid: f52abc452564bb94a96d5edbf559724e,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -567,10 +692,25 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 551674012}
     m_Modifications:
+    - target: {fileID: 650696084408611457, guid: f52abc452564bb94a96d5edbf559724e,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
+    - target: {fileID: 1772621766682089805, guid: f52abc452564bb94a96d5edbf559724e,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     - target: {fileID: 2624747480165519636, guid: f52abc452564bb94a96d5edbf559724e,
         type: 3}
       propertyPath: m_Name
       value: TrafficCones (5)
+      objectReference: {fileID: 0}
+    - target: {fileID: 2624747480165519636, guid: f52abc452564bb94a96d5edbf559724e,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     - target: {fileID: 3776023611716791233, guid: f52abc452564bb94a96d5edbf559724e,
         type: 3}
@@ -622,6 +762,16 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4212896488739525482, guid: f52abc452564bb94a96d5edbf559724e,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
+    - target: {fileID: 8004567573799405279, guid: f52abc452564bb94a96d5edbf559724e,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -641,10 +791,25 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 551674012}
     m_Modifications:
+    - target: {fileID: 650696084408611457, guid: f52abc452564bb94a96d5edbf559724e,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
+    - target: {fileID: 1772621766682089805, guid: f52abc452564bb94a96d5edbf559724e,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     - target: {fileID: 2624747480165519636, guid: f52abc452564bb94a96d5edbf559724e,
         type: 3}
       propertyPath: m_Name
       value: TrafficCones (28)
+      objectReference: {fileID: 0}
+    - target: {fileID: 2624747480165519636, guid: f52abc452564bb94a96d5edbf559724e,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     - target: {fileID: 3776023611716791233, guid: f52abc452564bb94a96d5edbf559724e,
         type: 3}
@@ -696,6 +861,16 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4212896488739525482, guid: f52abc452564bb94a96d5edbf559724e,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
+    - target: {fileID: 8004567573799405279, guid: f52abc452564bb94a96d5edbf559724e,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -715,10 +890,25 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 951369462}
     m_Modifications:
+    - target: {fileID: 650696084408611457, guid: f52abc452564bb94a96d5edbf559724e,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
+    - target: {fileID: 1772621766682089805, guid: f52abc452564bb94a96d5edbf559724e,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     - target: {fileID: 2624747480165519636, guid: f52abc452564bb94a96d5edbf559724e,
         type: 3}
       propertyPath: m_Name
       value: TrafficCones
+      objectReference: {fileID: 0}
+    - target: {fileID: 2624747480165519636, guid: f52abc452564bb94a96d5edbf559724e,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     - target: {fileID: 3776023611716791233, guid: f52abc452564bb94a96d5edbf559724e,
         type: 3}
@@ -770,6 +960,16 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4212896488739525482, guid: f52abc452564bb94a96d5edbf559724e,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
+    - target: {fileID: 8004567573799405279, guid: f52abc452564bb94a96d5edbf559724e,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -795,7 +995,7 @@ GameObject:
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
+  m_StaticEditorFlags: 2147483647
   m_IsActive: 1
 --- !u!4 &370658207
 Transform:
@@ -821,10 +1021,25 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 551674012}
     m_Modifications:
+    - target: {fileID: 650696084408611457, guid: f52abc452564bb94a96d5edbf559724e,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
+    - target: {fileID: 1772621766682089805, guid: f52abc452564bb94a96d5edbf559724e,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     - target: {fileID: 2624747480165519636, guid: f52abc452564bb94a96d5edbf559724e,
         type: 3}
       propertyPath: m_Name
       value: TrafficCones (21)
+      objectReference: {fileID: 0}
+    - target: {fileID: 2624747480165519636, guid: f52abc452564bb94a96d5edbf559724e,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     - target: {fileID: 3776023611716791233, guid: f52abc452564bb94a96d5edbf559724e,
         type: 3}
@@ -876,6 +1091,16 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4212896488739525482, guid: f52abc452564bb94a96d5edbf559724e,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
+    - target: {fileID: 8004567573799405279, guid: f52abc452564bb94a96d5edbf559724e,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -895,10 +1120,25 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1582318716}
     m_Modifications:
+    - target: {fileID: 650696084408611457, guid: f52abc452564bb94a96d5edbf559724e,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
+    - target: {fileID: 1772621766682089805, guid: f52abc452564bb94a96d5edbf559724e,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     - target: {fileID: 2624747480165519636, guid: f52abc452564bb94a96d5edbf559724e,
         type: 3}
       propertyPath: m_Name
       value: TrafficCones (1)
+      objectReference: {fileID: 0}
+    - target: {fileID: 2624747480165519636, guid: f52abc452564bb94a96d5edbf559724e,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     - target: {fileID: 3776023611716791233, guid: f52abc452564bb94a96d5edbf559724e,
         type: 3}
@@ -950,6 +1190,16 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4212896488739525482, guid: f52abc452564bb94a96d5edbf559724e,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
+    - target: {fileID: 8004567573799405279, guid: f52abc452564bb94a96d5edbf559724e,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -975,7 +1225,7 @@ GameObject:
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
+  m_StaticEditorFlags: 2147483647
   m_IsActive: 1
 --- !u!4 &551674012
 Transform:
@@ -1033,10 +1283,25 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 551674012}
     m_Modifications:
+    - target: {fileID: 650696084408611457, guid: f52abc452564bb94a96d5edbf559724e,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
+    - target: {fileID: 1772621766682089805, guid: f52abc452564bb94a96d5edbf559724e,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     - target: {fileID: 2624747480165519636, guid: f52abc452564bb94a96d5edbf559724e,
         type: 3}
       propertyPath: m_Name
       value: TrafficCones (25)
+      objectReference: {fileID: 0}
+    - target: {fileID: 2624747480165519636, guid: f52abc452564bb94a96d5edbf559724e,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     - target: {fileID: 3776023611716791233, guid: f52abc452564bb94a96d5edbf559724e,
         type: 3}
@@ -1088,6 +1353,16 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4212896488739525482, guid: f52abc452564bb94a96d5edbf559724e,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
+    - target: {fileID: 8004567573799405279, guid: f52abc452564bb94a96d5edbf559724e,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -1107,10 +1382,25 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 551674012}
     m_Modifications:
+    - target: {fileID: 650696084408611457, guid: f52abc452564bb94a96d5edbf559724e,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
+    - target: {fileID: 1772621766682089805, guid: f52abc452564bb94a96d5edbf559724e,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     - target: {fileID: 2624747480165519636, guid: f52abc452564bb94a96d5edbf559724e,
         type: 3}
       propertyPath: m_Name
       value: TrafficCones (27)
+      objectReference: {fileID: 0}
+    - target: {fileID: 2624747480165519636, guid: f52abc452564bb94a96d5edbf559724e,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     - target: {fileID: 3776023611716791233, guid: f52abc452564bb94a96d5edbf559724e,
         type: 3}
@@ -1162,6 +1452,16 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4212896488739525482, guid: f52abc452564bb94a96d5edbf559724e,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
+    - target: {fileID: 8004567573799405279, guid: f52abc452564bb94a96d5edbf559724e,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -1181,10 +1481,25 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 551674012}
     m_Modifications:
+    - target: {fileID: 650696084408611457, guid: f52abc452564bb94a96d5edbf559724e,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
+    - target: {fileID: 1772621766682089805, guid: f52abc452564bb94a96d5edbf559724e,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     - target: {fileID: 2624747480165519636, guid: f52abc452564bb94a96d5edbf559724e,
         type: 3}
       propertyPath: m_Name
       value: TrafficCones (23)
+      objectReference: {fileID: 0}
+    - target: {fileID: 2624747480165519636, guid: f52abc452564bb94a96d5edbf559724e,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     - target: {fileID: 3776023611716791233, guid: f52abc452564bb94a96d5edbf559724e,
         type: 3}
@@ -1236,6 +1551,16 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4212896488739525482, guid: f52abc452564bb94a96d5edbf559724e,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
+    - target: {fileID: 8004567573799405279, guid: f52abc452564bb94a96d5edbf559724e,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -1255,10 +1580,25 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 551674012}
     m_Modifications:
+    - target: {fileID: 650696084408611457, guid: f52abc452564bb94a96d5edbf559724e,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
+    - target: {fileID: 1772621766682089805, guid: f52abc452564bb94a96d5edbf559724e,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     - target: {fileID: 2624747480165519636, guid: f52abc452564bb94a96d5edbf559724e,
         type: 3}
       propertyPath: m_Name
       value: TrafficCones (15)
+      objectReference: {fileID: 0}
+    - target: {fileID: 2624747480165519636, guid: f52abc452564bb94a96d5edbf559724e,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     - target: {fileID: 3776023611716791233, guid: f52abc452564bb94a96d5edbf559724e,
         type: 3}
@@ -1310,6 +1650,16 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4212896488739525482, guid: f52abc452564bb94a96d5edbf559724e,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
+    - target: {fileID: 8004567573799405279, guid: f52abc452564bb94a96d5edbf559724e,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -1329,10 +1679,25 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 551674012}
     m_Modifications:
+    - target: {fileID: 650696084408611457, guid: f52abc452564bb94a96d5edbf559724e,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
+    - target: {fileID: 1772621766682089805, guid: f52abc452564bb94a96d5edbf559724e,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     - target: {fileID: 2624747480165519636, guid: f52abc452564bb94a96d5edbf559724e,
         type: 3}
       propertyPath: m_Name
       value: TrafficCones (2)
+      objectReference: {fileID: 0}
+    - target: {fileID: 2624747480165519636, guid: f52abc452564bb94a96d5edbf559724e,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     - target: {fileID: 3776023611716791233, guid: f52abc452564bb94a96d5edbf559724e,
         type: 3}
@@ -1384,6 +1749,16 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4212896488739525482, guid: f52abc452564bb94a96d5edbf559724e,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
+    - target: {fileID: 8004567573799405279, guid: f52abc452564bb94a96d5edbf559724e,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -1403,10 +1778,25 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 551674012}
     m_Modifications:
+    - target: {fileID: 650696084408611457, guid: f52abc452564bb94a96d5edbf559724e,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
+    - target: {fileID: 1772621766682089805, guid: f52abc452564bb94a96d5edbf559724e,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     - target: {fileID: 2624747480165519636, guid: f52abc452564bb94a96d5edbf559724e,
         type: 3}
       propertyPath: m_Name
       value: TrafficCones (1)
+      objectReference: {fileID: 0}
+    - target: {fileID: 2624747480165519636, guid: f52abc452564bb94a96d5edbf559724e,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     - target: {fileID: 3776023611716791233, guid: f52abc452564bb94a96d5edbf559724e,
         type: 3}
@@ -1458,6 +1848,16 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4212896488739525482, guid: f52abc452564bb94a96d5edbf559724e,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
+    - target: {fileID: 8004567573799405279, guid: f52abc452564bb94a96d5edbf559724e,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -1483,7 +1883,7 @@ GameObject:
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
+  m_StaticEditorFlags: 2147483647
   m_IsActive: 1
 --- !u!4 &951369462
 Transform:
@@ -1510,10 +1910,25 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 551674012}
     m_Modifications:
+    - target: {fileID: 650696084408611457, guid: f52abc452564bb94a96d5edbf559724e,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
+    - target: {fileID: 1772621766682089805, guid: f52abc452564bb94a96d5edbf559724e,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     - target: {fileID: 2624747480165519636, guid: f52abc452564bb94a96d5edbf559724e,
         type: 3}
       propertyPath: m_Name
       value: TrafficCones (26)
+      objectReference: {fileID: 0}
+    - target: {fileID: 2624747480165519636, guid: f52abc452564bb94a96d5edbf559724e,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     - target: {fileID: 3776023611716791233, guid: f52abc452564bb94a96d5edbf559724e,
         type: 3}
@@ -1565,6 +1980,16 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4212896488739525482, guid: f52abc452564bb94a96d5edbf559724e,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
+    - target: {fileID: 8004567573799405279, guid: f52abc452564bb94a96d5edbf559724e,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -1584,10 +2009,25 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1746811523}
     m_Modifications:
+    - target: {fileID: 650696084408611457, guid: f52abc452564bb94a96d5edbf559724e,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
+    - target: {fileID: 1772621766682089805, guid: f52abc452564bb94a96d5edbf559724e,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     - target: {fileID: 2624747480165519636, guid: f52abc452564bb94a96d5edbf559724e,
         type: 3}
       propertyPath: m_Name
       value: TrafficCones
+      objectReference: {fileID: 0}
+    - target: {fileID: 2624747480165519636, guid: f52abc452564bb94a96d5edbf559724e,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     - target: {fileID: 3776023611716791233, guid: f52abc452564bb94a96d5edbf559724e,
         type: 3}
@@ -1639,6 +2079,16 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4212896488739525482, guid: f52abc452564bb94a96d5edbf559724e,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
+    - target: {fileID: 8004567573799405279, guid: f52abc452564bb94a96d5edbf559724e,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -1658,10 +2108,25 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 551674012}
     m_Modifications:
+    - target: {fileID: 650696084408611457, guid: f52abc452564bb94a96d5edbf559724e,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
+    - target: {fileID: 1772621766682089805, guid: f52abc452564bb94a96d5edbf559724e,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     - target: {fileID: 2624747480165519636, guid: f52abc452564bb94a96d5edbf559724e,
         type: 3}
       propertyPath: m_Name
       value: TrafficCones (19)
+      objectReference: {fileID: 0}
+    - target: {fileID: 2624747480165519636, guid: f52abc452564bb94a96d5edbf559724e,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     - target: {fileID: 3776023611716791233, guid: f52abc452564bb94a96d5edbf559724e,
         type: 3}
@@ -1713,6 +2178,16 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4212896488739525482, guid: f52abc452564bb94a96d5edbf559724e,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
+    - target: {fileID: 8004567573799405279, guid: f52abc452564bb94a96d5edbf559724e,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -1732,10 +2207,25 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 551674012}
     m_Modifications:
+    - target: {fileID: 650696084408611457, guid: f52abc452564bb94a96d5edbf559724e,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
+    - target: {fileID: 1772621766682089805, guid: f52abc452564bb94a96d5edbf559724e,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     - target: {fileID: 2624747480165519636, guid: f52abc452564bb94a96d5edbf559724e,
         type: 3}
       propertyPath: m_Name
       value: TrafficCones (7)
+      objectReference: {fileID: 0}
+    - target: {fileID: 2624747480165519636, guid: f52abc452564bb94a96d5edbf559724e,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     - target: {fileID: 3776023611716791233, guid: f52abc452564bb94a96d5edbf559724e,
         type: 3}
@@ -1787,6 +2277,16 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4212896488739525482, guid: f52abc452564bb94a96d5edbf559724e,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
+    - target: {fileID: 8004567573799405279, guid: f52abc452564bb94a96d5edbf559724e,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -1806,10 +2306,25 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 551674012}
     m_Modifications:
+    - target: {fileID: 650696084408611457, guid: f52abc452564bb94a96d5edbf559724e,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
+    - target: {fileID: 1772621766682089805, guid: f52abc452564bb94a96d5edbf559724e,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     - target: {fileID: 2624747480165519636, guid: f52abc452564bb94a96d5edbf559724e,
         type: 3}
       propertyPath: m_Name
       value: TrafficCones (24)
+      objectReference: {fileID: 0}
+    - target: {fileID: 2624747480165519636, guid: f52abc452564bb94a96d5edbf559724e,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     - target: {fileID: 3776023611716791233, guid: f52abc452564bb94a96d5edbf559724e,
         type: 3}
@@ -1860,6 +2375,16 @@ PrefabInstance:
         type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4212896488739525482, guid: f52abc452564bb94a96d5edbf559724e,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
+    - target: {fileID: 8004567573799405279, guid: f52abc452564bb94a96d5edbf559724e,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -1954,10 +2479,25 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1168304934}
     m_Modifications:
+    - target: {fileID: 650696084408611457, guid: f52abc452564bb94a96d5edbf559724e,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
+    - target: {fileID: 1772621766682089805, guid: f52abc452564bb94a96d5edbf559724e,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     - target: {fileID: 2624747480165519636, guid: f52abc452564bb94a96d5edbf559724e,
         type: 3}
       propertyPath: m_Name
       value: TrafficCones (1)
+      objectReference: {fileID: 0}
+    - target: {fileID: 2624747480165519636, guid: f52abc452564bb94a96d5edbf559724e,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     - target: {fileID: 3776023611716791233, guid: f52abc452564bb94a96d5edbf559724e,
         type: 3}
@@ -2009,6 +2549,16 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4212896488739525482, guid: f52abc452564bb94a96d5edbf559724e,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
+    - target: {fileID: 8004567573799405279, guid: f52abc452564bb94a96d5edbf559724e,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -2028,10 +2578,25 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 551674012}
     m_Modifications:
+    - target: {fileID: 650696084408611457, guid: f52abc452564bb94a96d5edbf559724e,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
+    - target: {fileID: 1772621766682089805, guid: f52abc452564bb94a96d5edbf559724e,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     - target: {fileID: 2624747480165519636, guid: f52abc452564bb94a96d5edbf559724e,
         type: 3}
       propertyPath: m_Name
       value: TrafficCones (6)
+      objectReference: {fileID: 0}
+    - target: {fileID: 2624747480165519636, guid: f52abc452564bb94a96d5edbf559724e,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     - target: {fileID: 3776023611716791233, guid: f52abc452564bb94a96d5edbf559724e,
         type: 3}
@@ -2083,6 +2648,16 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4212896488739525482, guid: f52abc452564bb94a96d5edbf559724e,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
+    - target: {fileID: 8004567573799405279, guid: f52abc452564bb94a96d5edbf559724e,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -2108,7 +2683,7 @@ GameObject:
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
+  m_StaticEditorFlags: 2147483647
   m_IsActive: 1
 --- !u!4 &1168304934
 Transform:
@@ -2135,10 +2710,25 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 189370133}
     m_Modifications:
+    - target: {fileID: 650696084408611457, guid: f52abc452564bb94a96d5edbf559724e,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
+    - target: {fileID: 1772621766682089805, guid: f52abc452564bb94a96d5edbf559724e,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     - target: {fileID: 2624747480165519636, guid: f52abc452564bb94a96d5edbf559724e,
         type: 3}
       propertyPath: m_Name
       value: TrafficCones
+      objectReference: {fileID: 0}
+    - target: {fileID: 2624747480165519636, guid: f52abc452564bb94a96d5edbf559724e,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     - target: {fileID: 3776023611716791233, guid: f52abc452564bb94a96d5edbf559724e,
         type: 3}
@@ -2189,6 +2779,16 @@ PrefabInstance:
         type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4212896488739525482, guid: f52abc452564bb94a96d5edbf559724e,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
+    - target: {fileID: 8004567573799405279, guid: f52abc452564bb94a96d5edbf559724e,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -2319,7 +2919,7 @@ Material:
     - _ZWrite: 0
     m_Colors:
     - _BaseColor: {r: 0, g: 0.09803922, b: 1, a: 1}
-    - _Color: {r: 0, g: 0.09803922, b: 1, a: 1}
+    - _Color: {r: 0, g: 0.09803919, b: 1, a: 1}
     - _EmissionColor: {r: 0.08735754, g: 0.08735754, b: 0.08735754, a: 1}
     - _SpecColor: {r: 0.19999996, g: 0.19999996, b: 0.19999996, a: 1}
   m_BuildTextureStacks: []
@@ -2331,6 +2931,26 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 637430824394654336, guid: 80ce1df09afc24a4a865845f62ce9451,
+        type: 3}
+      propertyPath: m_AnchorMax.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 637430824394654336, guid: 80ce1df09afc24a4a865845f62ce9451,
+        type: 3}
+      propertyPath: m_AnchorMin.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 637430824394654336, guid: 80ce1df09afc24a4a865845f62ce9451,
+        type: 3}
+      propertyPath: m_SizeDelta.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 637430824394654336, guid: 80ce1df09afc24a4a865845f62ce9451,
+        type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 724584601747048708, guid: 80ce1df09afc24a4a865845f62ce9451,
         type: 3}
       propertyPath: m_AnchorMax.y
@@ -2451,6 +3071,11 @@ PrefabInstance:
       propertyPath: m_AnchoredPosition.x
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 2914296914199277796, guid: 80ce1df09afc24a4a865845f62ce9451,
+        type: 3}
+      propertyPath: m_SizeDelta.y
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 3188965203145932575, guid: 80ce1df09afc24a4a865845f62ce9451,
         type: 3}
       propertyPath: m_SizeDelta.x
@@ -2459,6 +3084,31 @@ PrefabInstance:
     - target: {fileID: 3188965203145932575, guid: 80ce1df09afc24a4a865845f62ce9451,
         type: 3}
       propertyPath: m_SizeDelta.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3213131894951369427, guid: 80ce1df09afc24a4a865845f62ce9451,
+        type: 3}
+      propertyPath: m_AnchorMax.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3213131894951369427, guid: 80ce1df09afc24a4a865845f62ce9451,
+        type: 3}
+      propertyPath: m_AnchorMin.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3213131894951369427, guid: 80ce1df09afc24a4a865845f62ce9451,
+        type: 3}
+      propertyPath: m_SizeDelta.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3213131894951369427, guid: 80ce1df09afc24a4a865845f62ce9451,
+        type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3213131894951369427, guid: 80ce1df09afc24a4a865845f62ce9451,
+        type: 3}
+      propertyPath: m_AnchoredPosition.y
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 3344340571579328593, guid: 80ce1df09afc24a4a865845f62ce9451,
@@ -2487,6 +3137,31 @@ PrefabInstance:
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 3344340571579328593, guid: 80ce1df09afc24a4a865845f62ce9451,
+        type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5428963507869395396, guid: 80ce1df09afc24a4a865845f62ce9451,
+        type: 3}
+      propertyPath: m_AnchorMax.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5428963507869395396, guid: 80ce1df09afc24a4a865845f62ce9451,
+        type: 3}
+      propertyPath: m_AnchorMin.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5428963507869395396, guid: 80ce1df09afc24a4a865845f62ce9451,
+        type: 3}
+      propertyPath: m_SizeDelta.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5428963507869395396, guid: 80ce1df09afc24a4a865845f62ce9451,
+        type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5428963507869395396, guid: 80ce1df09afc24a4a865845f62ce9451,
         type: 3}
       propertyPath: m_AnchoredPosition.y
       value: 0
@@ -2534,6 +3209,11 @@ PrefabInstance:
     - target: {fileID: 5935777120508922731, guid: 80ce1df09afc24a4a865845f62ce9451,
         type: 3}
       propertyPath: m_AnchoredPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6077207750204759910, guid: 80ce1df09afc24a4a865845f62ce9451,
+        type: 3}
+      propertyPath: m_SizeDelta.y
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 6541066691736527829, guid: 80ce1df09afc24a4a865845f62ce9451,
@@ -2556,6 +3236,26 @@ PrefabInstance:
       propertyPath: m_AnchoredPosition.x
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 7227148961921970968, guid: 80ce1df09afc24a4a865845f62ce9451,
+        type: 3}
+      propertyPath: m_AnchorMax.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7227148961921970968, guid: 80ce1df09afc24a4a865845f62ce9451,
+        type: 3}
+      propertyPath: m_AnchorMin.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7227148961921970968, guid: 80ce1df09afc24a4a865845f62ce9451,
+        type: 3}
+      propertyPath: m_SizeDelta.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7227148961921970968, guid: 80ce1df09afc24a4a865845f62ce9451,
+        type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: 0
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -2569,10 +3269,25 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1746811523}
     m_Modifications:
+    - target: {fileID: 650696084408611457, guid: f52abc452564bb94a96d5edbf559724e,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
+    - target: {fileID: 1772621766682089805, guid: f52abc452564bb94a96d5edbf559724e,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     - target: {fileID: 2624747480165519636, guid: f52abc452564bb94a96d5edbf559724e,
         type: 3}
       propertyPath: m_Name
       value: TrafficCones (1)
+      objectReference: {fileID: 0}
+    - target: {fileID: 2624747480165519636, guid: f52abc452564bb94a96d5edbf559724e,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     - target: {fileID: 3776023611716791233, guid: f52abc452564bb94a96d5edbf559724e,
         type: 3}
@@ -2624,6 +3339,16 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4212896488739525482, guid: f52abc452564bb94a96d5edbf559724e,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
+    - target: {fileID: 8004567573799405279, guid: f52abc452564bb94a96d5edbf559724e,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -2643,10 +3368,25 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 11747682}
     m_Modifications:
+    - target: {fileID: 650696084408611457, guid: f52abc452564bb94a96d5edbf559724e,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
+    - target: {fileID: 1772621766682089805, guid: f52abc452564bb94a96d5edbf559724e,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     - target: {fileID: 2624747480165519636, guid: f52abc452564bb94a96d5edbf559724e,
         type: 3}
       propertyPath: m_Name
       value: TrafficCones
+      objectReference: {fileID: 0}
+    - target: {fileID: 2624747480165519636, guid: f52abc452564bb94a96d5edbf559724e,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     - target: {fileID: 3776023611716791233, guid: f52abc452564bb94a96d5edbf559724e,
         type: 3}
@@ -2698,6 +3438,16 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4212896488739525482, guid: f52abc452564bb94a96d5edbf559724e,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
+    - target: {fileID: 8004567573799405279, guid: f52abc452564bb94a96d5edbf559724e,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -2717,10 +3467,25 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 551674012}
     m_Modifications:
+    - target: {fileID: 650696084408611457, guid: f52abc452564bb94a96d5edbf559724e,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
+    - target: {fileID: 1772621766682089805, guid: f52abc452564bb94a96d5edbf559724e,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     - target: {fileID: 2624747480165519636, guid: f52abc452564bb94a96d5edbf559724e,
         type: 3}
       propertyPath: m_Name
       value: TrafficCones (11)
+      objectReference: {fileID: 0}
+    - target: {fileID: 2624747480165519636, guid: f52abc452564bb94a96d5edbf559724e,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     - target: {fileID: 3776023611716791233, guid: f52abc452564bb94a96d5edbf559724e,
         type: 3}
@@ -2772,6 +3537,16 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4212896488739525482, guid: f52abc452564bb94a96d5edbf559724e,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
+    - target: {fileID: 8004567573799405279, guid: f52abc452564bb94a96d5edbf559724e,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -2797,7 +3572,7 @@ GameObject:
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
+  m_StaticEditorFlags: 2147483647
   m_IsActive: 1
 --- !u!4 &1369539556
 Transform:
@@ -2824,10 +3599,25 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 551674012}
     m_Modifications:
+    - target: {fileID: 650696084408611457, guid: f52abc452564bb94a96d5edbf559724e,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
+    - target: {fileID: 1772621766682089805, guid: f52abc452564bb94a96d5edbf559724e,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     - target: {fileID: 2624747480165519636, guid: f52abc452564bb94a96d5edbf559724e,
         type: 3}
       propertyPath: m_Name
       value: TrafficCones (29)
+      objectReference: {fileID: 0}
+    - target: {fileID: 2624747480165519636, guid: f52abc452564bb94a96d5edbf559724e,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     - target: {fileID: 3776023611716791233, guid: f52abc452564bb94a96d5edbf559724e,
         type: 3}
@@ -2879,6 +3669,16 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4212896488739525482, guid: f52abc452564bb94a96d5edbf559724e,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
+    - target: {fileID: 8004567573799405279, guid: f52abc452564bb94a96d5edbf559724e,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -2898,10 +3698,25 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 551674012}
     m_Modifications:
+    - target: {fileID: 650696084408611457, guid: f52abc452564bb94a96d5edbf559724e,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
+    - target: {fileID: 1772621766682089805, guid: f52abc452564bb94a96d5edbf559724e,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     - target: {fileID: 2624747480165519636, guid: f52abc452564bb94a96d5edbf559724e,
         type: 3}
       propertyPath: m_Name
       value: TrafficCones (8)
+      objectReference: {fileID: 0}
+    - target: {fileID: 2624747480165519636, guid: f52abc452564bb94a96d5edbf559724e,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     - target: {fileID: 3776023611716791233, guid: f52abc452564bb94a96d5edbf559724e,
         type: 3}
@@ -2952,6 +3767,16 @@ PrefabInstance:
         type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4212896488739525482, guid: f52abc452564bb94a96d5edbf559724e,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
+    - target: {fileID: 8004567573799405279, guid: f52abc452564bb94a96d5edbf559724e,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -3256,10 +4081,25 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 551674012}
     m_Modifications:
+    - target: {fileID: 650696084408611457, guid: f52abc452564bb94a96d5edbf559724e,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
+    - target: {fileID: 1772621766682089805, guid: f52abc452564bb94a96d5edbf559724e,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     - target: {fileID: 2624747480165519636, guid: f52abc452564bb94a96d5edbf559724e,
         type: 3}
       propertyPath: m_Name
       value: TrafficCones (10)
+      objectReference: {fileID: 0}
+    - target: {fileID: 2624747480165519636, guid: f52abc452564bb94a96d5edbf559724e,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     - target: {fileID: 3776023611716791233, guid: f52abc452564bb94a96d5edbf559724e,
         type: 3}
@@ -3311,6 +4151,16 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4212896488739525482, guid: f52abc452564bb94a96d5edbf559724e,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
+    - target: {fileID: 8004567573799405279, guid: f52abc452564bb94a96d5edbf559724e,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -3348,7 +4198,7 @@ GameObject:
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
+  m_StaticEditorFlags: 2147483647
   m_IsActive: 1
 --- !u!4 &1582318716
 Transform:
@@ -3375,10 +4225,25 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1168304934}
     m_Modifications:
+    - target: {fileID: 650696084408611457, guid: f52abc452564bb94a96d5edbf559724e,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
+    - target: {fileID: 1772621766682089805, guid: f52abc452564bb94a96d5edbf559724e,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     - target: {fileID: 2624747480165519636, guid: f52abc452564bb94a96d5edbf559724e,
         type: 3}
       propertyPath: m_Name
       value: TrafficCones
+      objectReference: {fileID: 0}
+    - target: {fileID: 2624747480165519636, guid: f52abc452564bb94a96d5edbf559724e,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     - target: {fileID: 3776023611716791233, guid: f52abc452564bb94a96d5edbf559724e,
         type: 3}
@@ -3430,6 +4295,16 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4212896488739525482, guid: f52abc452564bb94a96d5edbf559724e,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
+    - target: {fileID: 8004567573799405279, guid: f52abc452564bb94a96d5edbf559724e,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -3449,10 +4324,25 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 189370133}
     m_Modifications:
+    - target: {fileID: 650696084408611457, guid: f52abc452564bb94a96d5edbf559724e,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
+    - target: {fileID: 1772621766682089805, guid: f52abc452564bb94a96d5edbf559724e,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     - target: {fileID: 2624747480165519636, guid: f52abc452564bb94a96d5edbf559724e,
         type: 3}
       propertyPath: m_Name
       value: TrafficCones (1)
+      objectReference: {fileID: 0}
+    - target: {fileID: 2624747480165519636, guid: f52abc452564bb94a96d5edbf559724e,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     - target: {fileID: 3776023611716791233, guid: f52abc452564bb94a96d5edbf559724e,
         type: 3}
@@ -3504,6 +4394,16 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4212896488739525482, guid: f52abc452564bb94a96d5edbf559724e,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
+    - target: {fileID: 8004567573799405279, guid: f52abc452564bb94a96d5edbf559724e,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -3523,10 +4423,25 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 551674012}
     m_Modifications:
+    - target: {fileID: 650696084408611457, guid: f52abc452564bb94a96d5edbf559724e,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
+    - target: {fileID: 1772621766682089805, guid: f52abc452564bb94a96d5edbf559724e,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     - target: {fileID: 2624747480165519636, guid: f52abc452564bb94a96d5edbf559724e,
         type: 3}
       propertyPath: m_Name
       value: TrafficCones (20)
+      objectReference: {fileID: 0}
+    - target: {fileID: 2624747480165519636, guid: f52abc452564bb94a96d5edbf559724e,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     - target: {fileID: 3776023611716791233, guid: f52abc452564bb94a96d5edbf559724e,
         type: 3}
@@ -3578,6 +4493,16 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4212896488739525482, guid: f52abc452564bb94a96d5edbf559724e,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
+    - target: {fileID: 8004567573799405279, guid: f52abc452564bb94a96d5edbf559724e,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -3603,7 +4528,7 @@ GameObject:
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
+  m_StaticEditorFlags: 2147483647
   m_IsActive: 1
 --- !u!4 &1703986330
 Transform:
@@ -3703,7 +4628,7 @@ GameObject:
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
+  m_StaticEditorFlags: 2147483647
   m_IsActive: 1
 --- !u!4 &1746811523
 Transform:
@@ -3730,10 +4655,25 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 11747682}
     m_Modifications:
+    - target: {fileID: 650696084408611457, guid: f52abc452564bb94a96d5edbf559724e,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
+    - target: {fileID: 1772621766682089805, guid: f52abc452564bb94a96d5edbf559724e,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     - target: {fileID: 2624747480165519636, guid: f52abc452564bb94a96d5edbf559724e,
         type: 3}
       propertyPath: m_Name
       value: TrafficCones (1)
+      objectReference: {fileID: 0}
+    - target: {fileID: 2624747480165519636, guid: f52abc452564bb94a96d5edbf559724e,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     - target: {fileID: 3776023611716791233, guid: f52abc452564bb94a96d5edbf559724e,
         type: 3}
@@ -3785,6 +4725,16 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4212896488739525482, guid: f52abc452564bb94a96d5edbf559724e,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
+    - target: {fileID: 8004567573799405279, guid: f52abc452564bb94a96d5edbf559724e,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -3804,10 +4754,25 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 551674012}
     m_Modifications:
+    - target: {fileID: 650696084408611457, guid: f52abc452564bb94a96d5edbf559724e,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
+    - target: {fileID: 1772621766682089805, guid: f52abc452564bb94a96d5edbf559724e,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     - target: {fileID: 2624747480165519636, guid: f52abc452564bb94a96d5edbf559724e,
         type: 3}
       propertyPath: m_Name
       value: TrafficCones (16)
+      objectReference: {fileID: 0}
+    - target: {fileID: 2624747480165519636, guid: f52abc452564bb94a96d5edbf559724e,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     - target: {fileID: 3776023611716791233, guid: f52abc452564bb94a96d5edbf559724e,
         type: 3}
@@ -3859,6 +4824,16 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4212896488739525482, guid: f52abc452564bb94a96d5edbf559724e,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
+    - target: {fileID: 8004567573799405279, guid: f52abc452564bb94a96d5edbf559724e,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -3878,10 +4853,25 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1582318716}
     m_Modifications:
+    - target: {fileID: 650696084408611457, guid: f52abc452564bb94a96d5edbf559724e,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
+    - target: {fileID: 1772621766682089805, guid: f52abc452564bb94a96d5edbf559724e,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     - target: {fileID: 2624747480165519636, guid: f52abc452564bb94a96d5edbf559724e,
         type: 3}
       propertyPath: m_Name
       value: TrafficCones
+      objectReference: {fileID: 0}
+    - target: {fileID: 2624747480165519636, guid: f52abc452564bb94a96d5edbf559724e,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     - target: {fileID: 3776023611716791233, guid: f52abc452564bb94a96d5edbf559724e,
         type: 3}
@@ -3932,6 +4922,16 @@ PrefabInstance:
         type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4212896488739525482, guid: f52abc452564bb94a96d5edbf559724e,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
+    - target: {fileID: 8004567573799405279, guid: f52abc452564bb94a96d5edbf559724e,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -3952,10 +4952,25 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 551674012}
     m_Modifications:
+    - target: {fileID: 650696084408611457, guid: f52abc452564bb94a96d5edbf559724e,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
+    - target: {fileID: 1772621766682089805, guid: f52abc452564bb94a96d5edbf559724e,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     - target: {fileID: 2624747480165519636, guid: f52abc452564bb94a96d5edbf559724e,
         type: 3}
       propertyPath: m_Name
       value: TrafficCones
+      objectReference: {fileID: 0}
+    - target: {fileID: 2624747480165519636, guid: f52abc452564bb94a96d5edbf559724e,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     - target: {fileID: 3776023611716791233, guid: f52abc452564bb94a96d5edbf559724e,
         type: 3}
@@ -4006,6 +5021,16 @@ PrefabInstance:
         type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4212896488739525482, guid: f52abc452564bb94a96d5edbf559724e,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
+    - target: {fileID: 8004567573799405279, guid: f52abc452564bb94a96d5edbf559724e,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -4026,10 +5051,25 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1369539556}
     m_Modifications:
+    - target: {fileID: 650696084408611457, guid: f52abc452564bb94a96d5edbf559724e,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
+    - target: {fileID: 1772621766682089805, guid: f52abc452564bb94a96d5edbf559724e,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     - target: {fileID: 2624747480165519636, guid: f52abc452564bb94a96d5edbf559724e,
         type: 3}
       propertyPath: m_Name
       value: TrafficCones
+      objectReference: {fileID: 0}
+    - target: {fileID: 2624747480165519636, guid: f52abc452564bb94a96d5edbf559724e,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     - target: {fileID: 3776023611716791233, guid: f52abc452564bb94a96d5edbf559724e,
         type: 3}
@@ -4081,6 +5121,16 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4212896488739525482, guid: f52abc452564bb94a96d5edbf559724e,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
+    - target: {fileID: 8004567573799405279, guid: f52abc452564bb94a96d5edbf559724e,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -4100,10 +5150,25 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 551674012}
     m_Modifications:
+    - target: {fileID: 650696084408611457, guid: f52abc452564bb94a96d5edbf559724e,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
+    - target: {fileID: 1772621766682089805, guid: f52abc452564bb94a96d5edbf559724e,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     - target: {fileID: 2624747480165519636, guid: f52abc452564bb94a96d5edbf559724e,
         type: 3}
       propertyPath: m_Name
       value: TrafficCones (22)
+      objectReference: {fileID: 0}
+    - target: {fileID: 2624747480165519636, guid: f52abc452564bb94a96d5edbf559724e,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     - target: {fileID: 3776023611716791233, guid: f52abc452564bb94a96d5edbf559724e,
         type: 3}
@@ -4155,6 +5220,16 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4212896488739525482, guid: f52abc452564bb94a96d5edbf559724e,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
+    - target: {fileID: 8004567573799405279, guid: f52abc452564bb94a96d5edbf559724e,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -4174,10 +5249,25 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1703986330}
     m_Modifications:
+    - target: {fileID: 650696084408611457, guid: f52abc452564bb94a96d5edbf559724e,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
+    - target: {fileID: 1772621766682089805, guid: f52abc452564bb94a96d5edbf559724e,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     - target: {fileID: 2624747480165519636, guid: f52abc452564bb94a96d5edbf559724e,
         type: 3}
       propertyPath: m_Name
       value: TrafficCones
+      objectReference: {fileID: 0}
+    - target: {fileID: 2624747480165519636, guid: f52abc452564bb94a96d5edbf559724e,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     - target: {fileID: 3776023611716791233, guid: f52abc452564bb94a96d5edbf559724e,
         type: 3}
@@ -4229,6 +5319,16 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4212896488739525482, guid: f52abc452564bb94a96d5edbf559724e,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
+    - target: {fileID: 8004567573799405279, guid: f52abc452564bb94a96d5edbf559724e,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -4248,10 +5348,25 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 951369462}
     m_Modifications:
+    - target: {fileID: 650696084408611457, guid: f52abc452564bb94a96d5edbf559724e,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
+    - target: {fileID: 1772621766682089805, guid: f52abc452564bb94a96d5edbf559724e,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     - target: {fileID: 2624747480165519636, guid: f52abc452564bb94a96d5edbf559724e,
         type: 3}
       propertyPath: m_Name
       value: TrafficCones (1)
+      objectReference: {fileID: 0}
+    - target: {fileID: 2624747480165519636, guid: f52abc452564bb94a96d5edbf559724e,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     - target: {fileID: 3776023611716791233, guid: f52abc452564bb94a96d5edbf559724e,
         type: 3}
@@ -4303,6 +5418,16 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4212896488739525482, guid: f52abc452564bb94a96d5edbf559724e,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
+    - target: {fileID: 8004567573799405279, guid: f52abc452564bb94a96d5edbf559724e,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -4322,10 +5447,25 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 370658207}
     m_Modifications:
+    - target: {fileID: 650696084408611457, guid: f52abc452564bb94a96d5edbf559724e,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
+    - target: {fileID: 1772621766682089805, guid: f52abc452564bb94a96d5edbf559724e,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     - target: {fileID: 2624747480165519636, guid: f52abc452564bb94a96d5edbf559724e,
         type: 3}
       propertyPath: m_Name
       value: TrafficCones
+      objectReference: {fileID: 0}
+    - target: {fileID: 2624747480165519636, guid: f52abc452564bb94a96d5edbf559724e,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     - target: {fileID: 3776023611716791233, guid: f52abc452564bb94a96d5edbf559724e,
         type: 3}
@@ -4377,6 +5517,16 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4212896488739525482, guid: f52abc452564bb94a96d5edbf559724e,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
+    - target: {fileID: 8004567573799405279, guid: f52abc452564bb94a96d5edbf559724e,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -4396,10 +5546,25 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 551674012}
     m_Modifications:
+    - target: {fileID: 650696084408611457, guid: f52abc452564bb94a96d5edbf559724e,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
+    - target: {fileID: 1772621766682089805, guid: f52abc452564bb94a96d5edbf559724e,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     - target: {fileID: 2624747480165519636, guid: f52abc452564bb94a96d5edbf559724e,
         type: 3}
       propertyPath: m_Name
       value: TrafficCones (17)
+      objectReference: {fileID: 0}
+    - target: {fileID: 2624747480165519636, guid: f52abc452564bb94a96d5edbf559724e,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     - target: {fileID: 3776023611716791233, guid: f52abc452564bb94a96d5edbf559724e,
         type: 3}
@@ -4450,6 +5615,16 @@ PrefabInstance:
         type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4212896488739525482, guid: f52abc452564bb94a96d5edbf559724e,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
+    - target: {fileID: 8004567573799405279, guid: f52abc452564bb94a96d5edbf559724e,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []

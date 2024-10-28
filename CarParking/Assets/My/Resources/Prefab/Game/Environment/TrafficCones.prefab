@@ -11,7 +11,7 @@ GameObject:
   - component: {fileID: 5305827780028787815}
   - component: {fileID: 4986127390950485439}
   - component: {fileID: 1516966577018229953}
-  m_Layer: 7
+  m_Layer: 6
   m_Name: layer 1
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -94,7 +94,7 @@ GameObject:
   - component: {fileID: 3262912407782328757}
   - component: {fileID: 8313476442234929093}
   - component: {fileID: 5469154023382346008}
-  m_Layer: 7
+  m_Layer: 6
   m_Name: layer 2
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -175,7 +175,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 3776023611716791233}
-  m_Layer: 7
+  m_Layer: 6
   m_Name: TrafficCones
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -208,7 +208,7 @@ GameObject:
   m_Component:
   - component: {fileID: 3547965304539646416}
   - component: {fileID: 2630952312473352539}
-  m_Layer: 7
+  m_Layer: 6
   m_Name: TrafficCones
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -267,7 +267,7 @@ GameObject:
   - component: {fileID: 6629602100509217414}
   - component: {fileID: 8655921290705773501}
   - component: {fileID: 1526562938457970138}
-  m_Layer: 7
+  m_Layer: 6
   m_Name: layer 2_1
   m_TagString: Untagged
   m_Icon: {fileID: 0}

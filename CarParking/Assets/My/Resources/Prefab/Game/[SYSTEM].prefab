@@ -603,6 +603,6 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   _layer:
     serializedVersion: 2
-    m_Bits: 64
+    m_Bits: 1792
   _maxDistance: 1000
   _camera: {fileID: 5400559099108900418}

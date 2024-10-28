@@ -9,7 +9,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 5260758411624698836}
-  m_Layer: 7
+  m_Layer: 6
   m_Name: Barrier2
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -113,7 +113,7 @@ PrefabInstance:
     - target: {fileID: 2051354519210185303, guid: bd54396f614833c4aac609531580219e,
         type: 3}
       propertyPath: m_Layer
-      value: 7
+      value: 6
       objectReference: {fileID: 0}
     - target: {fileID: 2051354519210185303, guid: bd54396f614833c4aac609531580219e,
         type: 3}

@@ -11,11 +11,11 @@ TagManager:
   - 
   - Water
   - UI
-  - 
-  - 
-  - 
-  - 
-  - 
+  - Obstacle
+  - Water
+  - Interectable/Ground
+  - Interectable/Obstacle
+  - Interectable/Other
   - 
   - 
   - 

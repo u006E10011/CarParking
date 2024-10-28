@@ -13,6 +13,7 @@ namespace Project
         public Action OnGameOver;
         public Action OnWinner;
         public Action OnNextLevel;
+        public Action OnShowEnableEvaluationWindow;
         public Action<bool> OnPlaying;
 
         // Game technical event
