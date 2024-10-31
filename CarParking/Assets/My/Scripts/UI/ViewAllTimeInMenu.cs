@@ -11,7 +11,7 @@ namespace Project
 
         public void View()
         {
-            var currentTime = Format.Time(EventBus.Instance.OnGetPlaytime?.Invoke() ?? default);
+            var currentTime = Format.Time(EventBus.Instance.OnGetPlaytime?.Invoke() ?? default, milliseconds: true);
 
             var index = SceneManager.GetActiveScene().buildIndex - OffsetScene.OFFSET_LOGICK;
             var record = YandexGame.savesData.TimeOfPassege[index];

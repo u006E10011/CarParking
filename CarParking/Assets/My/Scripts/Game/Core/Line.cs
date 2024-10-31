@@ -54,7 +54,13 @@ namespace Project
             UpdateLine(newPoint);
         }
 
-        private Vector3 GetLastPoint() => _lineRenderer.GetPosition(Point.Count - 1);
+        private Vector3 GetLastPoint()
+        {
+            if (Point.Count == 0)
+                return Vector3.zero;
+
+            return _lineRenderer.GetPosition(Point.Count - 1);
+        }
 
         private void UpdateLine(Vector3 newPoint)
         {

@@ -38,7 +38,11 @@ namespace Project
                 }
                 else if (scene == Scene.Next)
                 {
-                    int index = YandexGame.savesData.PassedLevel[0] == true ? YandexGame.savesData.PassedLevel.FindIndex(p => p == false) : 0;
+                    int index = 0;
+
+                    if (YandexGame.savesData.PassedLevel[^1] != true)
+                        index = YandexGame.savesData.PassedLevel[0] == true ? YandexGame.savesData.PassedLevel.FindIndex(p => p == false) : 0;
+
                     LoadScene(index + OffsetScene.OFFSET_LOGICK);
 
                     return;

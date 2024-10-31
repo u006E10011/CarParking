@@ -20,18 +20,13 @@ namespace Project
             float.TryParse(result.ToString("F2"), out result);
 
             if ((passedLevel.All(p => p) && timeOfPassege.All(p => p > .1f)) && result > allTimeOfPassege)
-            {
                 YandexGame.NewLBScoreTimeConvert(ALL_TIME_OF_PASSED, result);
-                UnityEngine.Debug.Log($"<color=green>{result}</color<");
-            }
-
-            //Debug.Log($"Count: {count}\nPassedLevel: {passedLevel}\nAllTimeOfPassege: {allTimeOfPassege}\n Result: {result}");
         }
 
-        public static void MaxPassedLevel(int level)
+        public static void MaxPassedLevel()
         {
-            if(level > YandexGame.savesData.PassedLevel.FindIndex(p => p == false))
-                YandexGame.NewLeaderboardScores(MAX_PASSED_LEVEL, level);
+            var value = YandexGame.savesData.PassedLevel.Count(p => p == true);
+            YandexGame.NewLeaderboardScores(MAX_PASSED_LEVEL, value);
         }
 
     }

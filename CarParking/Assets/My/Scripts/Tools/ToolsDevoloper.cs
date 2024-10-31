@@ -35,10 +35,10 @@ namespace Project
                 }
             }
 #endif
-            if (Input.GetKeyDown(KeyCode.P))
+            if (Input.GetKey(KeyCode.LeftControl) && Input.GetKeyDown(KeyCode.P))
                 ResetProgress();
 
-            if (Input.GetKeyDown(KeyCode.Alpha0))
+            if (Input.GetKey(KeyCode.LeftControl) && Input.GetKeyDown(KeyCode.Alpha0))
                 PassedAllLevels();
         }
 
@@ -47,6 +47,10 @@ namespace Project
             YandexGame.ResetSaveProgress();
             YandexGame.SaveProgress();
         }
+
+        private void GetTimeOfPassege() => YandexGame.savesData.TimeOfPassege.ForEach(p => Debug.Log("Time of passege: " + p));
+        private void GetPassedLevel() => YandexGame.savesData.PassedLevel.ForEach(p => Debug.Log("Passed level: " + p));
+        private void GetUnlockLevel() => YandexGame.savesData.UnlockedLevel.ForEach(p => Debug.Log("Passed unlocked level: " + p));
 
         private void PassedAllLevels()
         {
@@ -84,6 +88,15 @@ namespace Project
 
             if (GUI.Button(new Rect(new Vector2(_position.x + (_offset.x * 3), _position.y + _offset.y), _size), "UnlockedAllLevel"))
                 UnlockedAllLevel();
+
+            if (GUI.Button(new Rect(new Vector2(_position.x + (_offset.x * 4), _position.y + _offset.y), _size), "GetTimeOfPassege"))
+                GetTimeOfPassege();
+
+            if (GUI.Button(new Rect(new Vector2(_position.x + (_offset.x * 5), _position.y + _offset.y), _size), "GetPassedLevel"))
+                GetPassedLevel();
+
+            if (GUI.Button(new Rect(new Vector2(_position.x + (_offset.x * 6), _position.y + _offset.y), _size), "GetUnlockLevel"))
+                GetUnlockLevel();
         }
     }
 }

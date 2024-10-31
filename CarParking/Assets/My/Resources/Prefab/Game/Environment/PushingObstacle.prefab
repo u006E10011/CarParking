@@ -305,9 +305,9 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   _upPostionY: 1
-  _downPostionY: 0.005
-  _upDuration: 0.2
-  _downDuration: 0.2
+  _downPostionY: -0.005
+  _upDuration: 0.1
+  _downDuration: 0.1
   _firstObstacle: {fileID: 3748790879852909382}
   _secondObstacle: {fileID: 3344469505761127010}
 --- !u!1 &7973900397888383618
@@ -673,8 +673,8 @@ BoxCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Size: {x: 0.8396892, y: 1.0730214, z: 0.19253996}
-  m_Center: {x: -0.24253523, y: 0.5267968, z: -0.0000010625323}
+  m_Size: {x: 0.8396924, y: 0.5946361, z: 0.19253996}
+  m_Center: {x: -0.24253684, y: 0.28760415, z: -0.0000010598706}
 --- !u!1001 &4106074355321843651
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -813,8 +813,8 @@ BoxCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Size: {x: 0.8396892, y: 1.0730214, z: 0.19253996}
-  m_Center: {x: -0.24253523, y: 0.5267968, z: -0.0000010625323}
+  m_Size: {x: 0.8396924, y: 0.5946361, z: 0.19253996}
+  m_Center: {x: -0.24253684, y: 0.28760415, z: -0.0000010598706}
 --- !u!1001 &5373172734773970182
 PrefabInstance:
   m_ObjectHideFlags: 0

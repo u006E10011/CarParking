@@ -21,13 +21,15 @@ namespace Project
         {
             var index = SceneManager.GetActiveScene().buildIndex - OffsetScene.OFFSET_LOGICK;
 
-            if (YandexGame.savesData.TimeOfPassege[index] == 0)
+            if (YandexGame.savesData.TimeOfPassege[index] < .1f)
             {
                 YandexGame.savesData.PassedLevel[index] = true;
-                YandexGame.savesData.UnlockedLevel[index] = true;
+                YandexGame.savesData.UnlockedLevel[index + 1] = true;
             }
 
-            Leaderboard.MaxPassedLevel(index);
+            Leaderboard.MaxPassedLevel();
+
+            EventBus.Instance.OnSetTheTimeOfPassed?.Invoke(index);
         }
     }
 }

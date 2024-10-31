@@ -19,6 +19,8 @@ namespace Project
         // Game technical event
         public Action OnActivatePlaytimeText;
         public Func<float> OnGetPlaytime;
+        public Action<int> OnSetTheTimeOfPassed;
+
         public Action<bool> OnLineIgnoreColliderOnDraw;
         public Action<bool> OnIsActiveLineDrawer;
 

@@ -833,7 +833,7 @@ MonoBehaviour:
   Animation:
     _danceValue: 0.015
     _danceDuration: 0.1
-    _duarationMultiplier: 0.05
+    _duarationMultiplier: 0.1
     _lootAhead: 0.1
     _positonMoveY: 0
     _durationStartGame: 0.3

@@ -73,7 +73,11 @@ namespace Project
             _missedLevels.Replace($": {_data.PassedLevel.Count - passedLevel}");
         }
 
-        private void InvokeEvalitionWindow() => YandexGame.ReviewShow(true);
+        private void InvokeEvalitionWindow()
+        {
+            if(YandexGame.EnvironmentData.reviewCanShow)
+                YandexGame.ReviewShow(true);
+        }
 
         private void ShowAllUnlockedLevel()
         {

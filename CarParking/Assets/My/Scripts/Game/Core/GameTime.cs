@@ -1,6 +1,5 @@
 ﻿using TMPro;
 using UnityEngine;
-using UnityEngine.SceneManagement;
 using YG;
 
 namespace Project
@@ -10,22 +9,19 @@ namespace Project
         [SerializeField] private TMP_Text _text;
 
         private float _time;
-        private int _index;
         private bool _isPlaying = true;
 
         private void OnEnable()
         {
-            EventBus.Instance.OnWinner += SetTimeOfPassege;
+            EventBus.Instance.OnSetTheTimeOfPassed += SetTimeOfPassege;
             EventBus.Instance.OnPlaying += Playing;
             EventBus.Instance.OnGetPlaytime += Time;
             EventBus.Instance.OnActivatePlaytimeText += Activate;
-
-            _index = SceneManager.GetActiveScene().buildIndex - OffsetScene.OFFSET_LOGICK;
         }
 
         private void OnDisable()
         {
-            EventBus.Instance.OnWinner -= SetTimeOfPassege;
+            EventBus.Instance.OnSetTheTimeOfPassed -= SetTimeOfPassege;
             EventBus.Instance.OnPlaying -= Playing;
             EventBus.Instance.OnGetPlaytime -= Time;
             EventBus.Instance.OnActivatePlaytimeText -= Activate;
@@ -52,12 +48,12 @@ namespace Project
             return _time;
         }
 
-        private void SetTimeOfPassege()
+        private void SetTimeOfPassege(int index)
         {
-            var timeOfPassed = YandexGame.savesData.TimeOfPassege[_index];
+            var timeOfPassed = YandexGame.savesData.TimeOfPassege[index];
 
             if (timeOfPassed > _time || timeOfPassed < .1f)
-                YandexGame.savesData.TimeOfPassege[_index] = _time;
+                YandexGame.savesData.TimeOfPassege[index] = _time;
         }
 
         private void Activate() => _text.enabled = true;

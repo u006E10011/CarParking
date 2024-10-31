@@ -7,9 +7,8 @@ namespace Project
     {
         private void Awake()
         {
-            YandexGame.GameReadyAPI();
-
             LoaderConfig.Init();
+            Language.Check();
         }
 
         private void OnEnable()
@@ -20,6 +19,11 @@ namespace Project
         private void OnDisable()
         {
             YandexGame.RewardVideoEvent -= RewardAds.Ads;
+        }
+
+        private void Start()
+        {
+            YandexGame.GameReadyAPI();
         }
     }
 }
