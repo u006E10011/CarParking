@@ -1,6 +1,5 @@
 ﻿using System.Collections.Generic;
 using UnityEngine;
-using YG;
 
 namespace Project
 {
@@ -60,7 +59,7 @@ namespace Project
             SoundController.Instance.Play(LoaderConfig.SoundConfig.Win);
 
             Leaderboard.SetAllTimeOfPasseg();
-            YandexGame.SaveProgress();
+            YTools.SaveSystem.Save();
         }
     }
 }

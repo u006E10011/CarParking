@@ -1,6 +1,5 @@
 ﻿using System.Linq;
 using UnityEngine;
-using YG;
 
 namespace Project
 {
@@ -11,7 +10,7 @@ namespace Project
 
         private void SkipLevel()
         {
-            var passedLevel = YandexGame.savesData.UnlockedLevel;
+            var passedLevel = YTools.SaveSystem.Data.UnlockedLevel;
             var index = 0;
 
             if (passedLevel[^1] != true)
@@ -29,8 +28,8 @@ namespace Project
 
         private void ShowAllUnlockedLevel()
         {
-            YandexGame.savesData.AllUnlockedLevel = YandexGame.savesData.UnlockedLevel.All(p => p == true);
-            YandexGame.SaveProgress();
+            YTools.SaveSystem.Data.AllUnlockedLevel = YTools.SaveSystem.Data.UnlockedLevel.All(p => p == true);
+            YTools.SaveSystem.Save();
         }
     }
 }

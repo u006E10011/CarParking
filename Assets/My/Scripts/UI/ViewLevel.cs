@@ -1,7 +1,6 @@
 ﻿using TMPro;
 using UnityEngine;
 using UnityEngine.UI;
-using YG;
 
 namespace Project
 {
@@ -24,7 +23,7 @@ namespace Project
             _adsButton.onClick.AddListener(ViewAds);
 
             Language.OnTranslate += View;
-            YandexGame.GetDataEvent += UpdateState;
+            //YandexGame.GetDataEvent += UpdateState;
             EventBus.Instance.OnUpdateLevelState += UpdateState;
         }
         private void OnDisable()
@@ -33,7 +32,7 @@ namespace Project
             _adsButton.onClick.RemoveListener(ViewAds);
 
             Language.OnTranslate -= View;
-            YandexGame.GetDataEvent -= UpdateState;
+            //YandexGame.GetDataEvent -= UpdateState;
             EventBus.Instance.OnUpdateLevelState -= UpdateState;
         }
 
@@ -43,7 +42,7 @@ namespace Project
         {
             _index = transform.GetSiblingIndex();
 
-            if (_index >= YandexGame.savesData.UnlockedLevel.Count)
+            if (_index >= YTools.SaveSystem.Data.UnlockedLevel.Count)
                 return;
 
             Unlock();
@@ -53,7 +52,7 @@ namespace Project
 
         private void Unlock()
         {
-            var levels = YandexGame.savesData.UnlockedLevel;
+            var levels = YTools.SaveSystem.Data.UnlockedLevel;
             var index = 0;
 
             if (levels[^1] != true)
@@ -75,10 +74,13 @@ namespace Project
         private void View()
         {
             _numberLevel.text = (_index + OffsetScene.OFFSET_VIEW).ToString();
-            _playtimeText.text = Format.Time(YandexGame.savesData.TimeOfPassege[_index], milliseconds: true);
+            _playtimeText.text = Format.Time(YTools.SaveSystem.Data.TimeOfPassege[_index], milliseconds: true);
         }
 
-        private void ViewAds() => YandexGame.RewVideoShow(RewardAds.SKIP_LEVEL);
+        private void ViewAds()
+        {
+            //YandexGame.RewVideoShow(RewardAds.SKIP_LEVEL);
+        }
 
         private async void Load() => await SceneLoader.LoadAsync(_index + OffsetScene.OFFSET_LOGICK);
     }

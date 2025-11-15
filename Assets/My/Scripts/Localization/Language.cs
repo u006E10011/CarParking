@@ -15,7 +15,7 @@
 
         public static void Check()
         {
-            Value = YG.YandexGame.EnvironmentData.language switch
+            Value = YTools.LanguageDetector.Value switch
             {
                 "ru" => LanguageType.RU,
                 "en" => LanguageType.EN,

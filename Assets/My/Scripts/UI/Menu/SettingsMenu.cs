@@ -1,6 +1,5 @@
 ﻿using UnityEngine;
 using UnityEngine.UI;
-using YG;
 
 namespace Project
 {
@@ -22,7 +21,7 @@ namespace Project
             _soundSlider.onValueChanged.AddListener(VolumeChange);
             _toggleSound.onValueChanged.AddListener(ToggleSound);
 
-            _evaluateButton.onClick.AddListener(Evaluate);
+            //_evaluateButton.onClick.AddListener(Evaluate);
 
             _ru.onClick.AddListener(RU);
             _en.onClick.AddListener(EN);
@@ -36,7 +35,7 @@ namespace Project
             _soundSlider.onValueChanged.RemoveListener(VolumeChange);
             _toggleSound.onValueChanged.RemoveListener(ToggleSound);
 
-            _evaluateButton.onClick.RemoveListener(Evaluate);
+            //_evaluateButton.onClick.RemoveListener(Evaluate);
 
             _ru.onClick.RemoveListener(RU);
             _en.onClick.RemoveListener(EN);
@@ -68,7 +67,7 @@ namespace Project
             _toggleSound.isOn = value;
         }
 
-        private void Evaluate() => YandexGame.ReviewShow(true);
+        //private void Evaluate() => YandexGame.ReviewShow(true);
 
         private void RU() => Language.Select(LanguageType.RU);
         private void EN() => Language.Select(LanguageType.EN);

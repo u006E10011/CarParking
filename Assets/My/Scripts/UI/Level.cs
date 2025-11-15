@@ -1,7 +1,6 @@
 ﻿using TMPro;
 using UnityEngine;
 using UnityEngine.SceneManagement;
-using YG;
 
 namespace Project
 {
@@ -21,10 +20,10 @@ namespace Project
         {
             var index = SceneManager.GetActiveScene().buildIndex - OffsetScene.OFFSET_LOGICK;
 
-            if (YandexGame.savesData.TimeOfPassege[index] < .1f)
+            if (YTools.SaveSystem.Data.TimeOfPassege[index] < .1f)
             {
-                YandexGame.savesData.PassedLevel[index] = true;
-                YandexGame.savesData.UnlockedLevel[index + 1] = true;
+                YTools.SaveSystem.Data.PassedLevel[index] = true;
+                YTools.SaveSystem.Data.UnlockedLevel[index + 1] = true;
             }
 
             Leaderboard.MaxPassedLevel();

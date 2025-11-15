@@ -1,7 +1,6 @@
 ﻿using Cysharp.Threading.Tasks;
 using System;
 using System.Threading;
-using YG;
 
 using static UnityEngine.SceneManagement.SceneManager;
 
@@ -40,8 +39,8 @@ namespace Project
                 {
                     int index = 0;
 
-                    if (YandexGame.savesData.PassedLevel[^1] != true)
-                        index = YandexGame.savesData.PassedLevel[0] == true ? YandexGame.savesData.PassedLevel.FindIndex(p => p == false) : 0;
+                    if (YTools.SaveSystem.Data.PassedLevel[^1] != true)
+                        index = YTools.SaveSystem.Data.PassedLevel[0] == true ? YTools.SaveSystem.Data.PassedLevel.FindIndex(p => p == false) : 0;
 
                     LoadScene(index + OffsetScene.OFFSET_LOGICK);
 

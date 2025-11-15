@@ -1,6 +1,5 @@
 ﻿using TMPro;
 using UnityEngine;
-using YG;
 
 namespace Project
 {
@@ -50,10 +49,10 @@ namespace Project
 
         private void SetTimeOfPassege(int index)
         {
-            var timeOfPassed = YandexGame.savesData.TimeOfPassege[index];
+            var timeOfPassed = YTools.SaveSystem.Data.TimeOfPassege[index];
 
             if (timeOfPassed > _time || timeOfPassed < .1f)
-                YandexGame.savesData.TimeOfPassege[index] = _time;
+                YTools.SaveSystem.Data.TimeOfPassege[index] = _time;
         }
 
         private void Activate() => _text.enabled = true;

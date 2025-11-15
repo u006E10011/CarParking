@@ -1,5 +1,4 @@
 ﻿using UnityEngine;
-using YG;
 
 namespace Project
 {
@@ -13,17 +12,17 @@ namespace Project
 
         private void OnEnable()
         {
-            YandexGame.RewardVideoEvent += RewardAds.Ads;
+            //YandexGame.RewardVideoEvent += RewardAds.Ads;
         }
 
         private void OnDisable()
         {
-            YandexGame.RewardVideoEvent -= RewardAds.Ads;
+            //YandexGame.RewardVideoEvent -= RewardAds.Ads;
         }
 
         private void Start()
         {
-            YandexGame.GameReadyAPI();
+            //YandexGame.GameReadyAPI();
         }
     }
 }

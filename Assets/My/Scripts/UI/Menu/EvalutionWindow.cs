@@ -1,6 +1,5 @@
 ﻿using UnityEngine;
 using System.Linq;
-using YG;
 using UnityEngine.UI;
 
 namespace Project
@@ -17,7 +16,7 @@ namespace Project
         [SerializeField] private Translate _passedLevel;
         [SerializeField] private Translate _missedLevels;
 
-        private SavesYG _data;
+        private YTools.SaveData _data;
 
         [Space(10)] public AnimationMenu Animation;
 
@@ -35,7 +34,7 @@ namespace Project
 
         private void Start()
         {
-            _data = YandexGame.savesData;
+            _data = YTools.SaveSystem.Data;
 
             ShowEnableWindow();
         }
@@ -44,7 +43,7 @@ namespace Project
         {
             ShowAllUnlockedLevel();
 
-            if (YandexGame.savesData.AllUnlockedLevel && !YandexGame.savesData.IsRewiedEvaluationWindow)
+            if (YTools.SaveSystem.Data.AllUnlockedLevel && !YTools.SaveSystem.Data.IsRewiedEvaluationWindow)
                 OpenWindow();
         }
 
@@ -57,7 +56,7 @@ namespace Project
             _data.IsRewiedEvaluationWindow = true;
             _panel.enabled = true;
 
-            YandexGame.SaveProgress();
+            YTools.SaveSystem.Save();
         }
         public void CloseWindow() => Animation.Close();
 
@@ -65,7 +64,7 @@ namespace Project
         {
             float result = 0;
             var passedLevel = _data.PassedLevel.Count(print => print == true);
-            YandexGame.savesData.TimeOfPassege.ForEach(p => result += p);
+            YTools.SaveSystem.Data.TimeOfPassege.ForEach(p => result += p);
 
             _allTimeOfPassege.Replace(": " + Format.Time(result, milliseconds: true, enableSuffix: true));
             _countLevel.Replace($": {_data.PassedLevel.Count}");
@@ -75,14 +74,14 @@ namespace Project
 
         private void InvokeEvalitionWindow()
         {
-            if(YandexGame.EnvironmentData.reviewCanShow)
-                YandexGame.ReviewShow(true);
+            //if(YandexGame.EnvironmentData.reviewCanShow)
+            //    YandexGame.ReviewShow(true);
         }
 
         private void ShowAllUnlockedLevel()
         {
-            YandexGame.savesData.AllUnlockedLevel = YandexGame.savesData.UnlockedLevel.All(p => p == true);
-            YandexGame.SaveProgress();
+            YTools.SaveSystem.Data.AllUnlockedLevel = YTools.SaveSystem.Data.UnlockedLevel.All(p => p == true);
+            YTools.SaveSystem.Save();
         }
     }
 }

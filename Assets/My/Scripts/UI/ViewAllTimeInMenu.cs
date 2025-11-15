@@ -1,6 +1,5 @@
 ﻿using UnityEngine;
 using UnityEngine.SceneManagement;
-using YG;
 
 namespace Project
 {
@@ -14,7 +13,7 @@ namespace Project
             var currentTime = Format.Time(EventBus.Instance.OnGetPlaytime?.Invoke() ?? default, milliseconds: true);
 
             var index = SceneManager.GetActiveScene().buildIndex - OffsetScene.OFFSET_LOGICK;
-            var record = YandexGame.savesData.TimeOfPassege[index];
+            var record = YTools.SaveSystem.Data.TimeOfPassege[index];
 
             _currentTime.Replace($": {currentTime}");
             _recordTime.Replace($": {Format.Time(record)}");
