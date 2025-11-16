@@ -10,11 +10,15 @@ namespace YTools
         {
             get
             {
-#if !UNITY_EDITOR
-                _type = Playgama.Bridge.device.type == Playgama.Modules.Device.DeviceType.Mobile? PlatformType.Mobile : PlatformType.PC;
-#endif
-
+#if UNITY_EDITOR
                 return _type;
+#elif UNITY_WEBGL
+            return _type = Playgama.Bridge.device.type == Playgama.Modules.Device.DeviceType.Mobile ? PlatformType.Mobile : PlatformType.PC;
+#elif UNITY_ANDROID
+            return _type = PlatformType.Mobile;
+#else
+            return _type;
+#endif
             }
         }
 
