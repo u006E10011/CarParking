@@ -54,13 +54,13 @@ namespace Project
         {
             if (_underWater)
             {
-                _rb.drag = _config.UnderWaterDrag;
-                _rb.angularDrag = _config.UnderWaterAngularDrag;
+                _rb.linearDamping = _config.UnderWaterDrag;
+                _rb.angularDamping = _config.UnderWaterAngularDrag;
             }
             else
             {
-                _rb.drag = _config.AirDrag;
-                _rb.angularDrag = _config.AirAngularDrag;
+                _rb.linearDamping = _config.AirDrag;
+                _rb.angularDamping = _config.AirAngularDrag;
             }
         }
     }
